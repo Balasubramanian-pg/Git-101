@@ -60,11 +60,13 @@ git merge --ff-only feature/user-auth
 
 ## Team Conventions
 
-Most professional teams standardize on one approach. Consistency matters more than which method you choose.
-
-Teams using pull request workflows often prefer `--no-ff` merges because the PR represents a logical unit of work worth preserving in history. The merge commit acts as a boundary marker between features.
-
-Teams practicing frequent rebasing before merge often end up with mostly fast-forward merges. By rebasing the feature branch onto the latest main before merging, they ensure the target has not moved. This produces linear history but requires discipline about keeping branches short.
+- Most professional teams standardize on one approach. 
+- Consistency matters more than which method you choose.
+- Teams using pull request workflows often prefer `--no-ff` merges because the PR represents a logical unit of work worth preserving in history.
+- The merge commit acts as a boundary marker between features.
+- Teams practicing frequent rebasing before merge often end up with mostly fast-forward merges.
+- By rebasing the feature branch onto the latest main before merging, they ensure the target has not moved.
+- This produces linear history but requires discipline about keeping branches short.
 
 ## Visual Comparison
 
