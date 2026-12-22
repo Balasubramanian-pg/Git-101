@@ -40,10 +40,10 @@ git merge --ff-only feature/user-auth
 
 ## Tradeoffs
 
-1. **Fast-forward advantages**:
-            a. Clean linear history.
-            b. No extra merge commits cluttering the log.
-            c. Easy to follow with simple tools like `git log --oneline`.
+1. **Fast-forward advantages**: <br>
+            a. Clean linear history. <br>
+            b. No extra merge commits cluttering the log. <br>
+            c. Easy to follow with simple tools like `git log --oneline`. <br>
             d. Works well for small teams or solo developers where branch divergence is rare.
 
 **Fast-forward disadvantages**: Loses information about when and how features were integrated. You cannot distinguish which commits belonged to which feature after the fact. The branch structure disappears from history.
