@@ -7,7 +7,8 @@ Git integrates branches in two distinct ways. Understanding which occurs and why
 **Fast-forward** happens when the target branch has no new commits since the feature branch diverged. 
 - Git simply moves the target branch pointer forward to match the feature branch. 
 - No new commit is created. 
-- The history remains linear because no actual merging occurred. The branches were never truly separate in terms of commit content.
+- The history remains linear because no actual merging occurred.
+- The branches were never truly separate in terms of commit content.
 
 **Merge commit** occurs when both branches have advanced independently. Git creates a new commit with two parents: one from each branch. This preserves the fact that parallel development happened. The history shows a fork and rejoin pattern.
 
