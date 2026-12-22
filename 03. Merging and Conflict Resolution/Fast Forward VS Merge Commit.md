@@ -40,17 +40,23 @@ git merge --ff-only feature/user-auth
 
 ## Tradeoffs
 
-1. **Fast-forward advantages**: <br>
-            a. Clean linear history. <br>
-            b. No extra merge commits cluttering the log. <br>
-            c. Easy to follow with simple tools like `git log --oneline`. <br>
-            d. Works well for small teams or solo developers where branch divergence is rare.
+### Fast-forward
 
-**Fast-forward disadvantages**: Loses information about when and how features were integrated. You cannot distinguish which commits belonged to which feature after the fact. The branch structure disappears from history.
+| Advantages | Disadvantages |
+|---|---|
+| Clean linear history. | Loses information about when and how features were integrated. |
+| No extra merge commits cluttering the log. | You cannot distinguish which commits belonged to which feature after the fact. |
+| Easy to follow with simple tools like `git log --oneline`. | The branch structure disappears from history. |
+| Works well for small teams or solo developers where branch divergence is rare. | |
 
-**Merge commit advantages**: Preserves topical grouping. All commits from a feature remain visually connected through the merge commit. Makes it easy to revert an entire feature by reverting the merge commit. Provides audit trail showing when integration decisions were made.
+### Merge commit
 
-**Merge commit disadvantages**: Clutters history with merge noise. Complex projects accumulate hundreds of merge commits that add little value. Makes `git log` output harder to read without filtering.
+| Advantages | Disadvantages |
+|---|---|
+| Preserves topical grouping. | Clutters history with merge noise. |
+| All commits from a feature remain visually connected through the merge commit. | Complex projects accumulate hundreds of merge commits that add little value. |
+| Makes it easy to revert an entire feature by reverting the merge commit. | Makes `git log` output harder to read without filtering. |
+| Provides audit trail showing when integration decisions were made. | |
 
 ## Team Conventions
 
