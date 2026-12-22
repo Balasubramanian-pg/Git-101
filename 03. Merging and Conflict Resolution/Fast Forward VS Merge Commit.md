@@ -18,9 +18,12 @@ Git integrates branches in two distinct ways. Understanding which occurs and why
 ## When Each Occurs
 
 Fast-forward is **automatic** when you branch from main, make commits, and no one else pushes to main during your work. 
-The moment another developer merges their work to main while you are developing, _**fast-forward becomes impossible**_. Your branches have diverged. Git must create a merge commit to reconcile the two lines of history.
+The moment another developer merges their work to main while you are developing, _**fast-forward becomes impossible**_. 
+- Your branches have diverged.
+- Git must create a merge commit to reconcile the two lines of history.
 
-You can force a merge commit even when fast-forward is possible using the `--no-ff` flag. This creates an explicit integration point in history regardless of whether it is technically necessary.
+You can force a merge commit even when fast-forward is possible using the `--no-ff` flag. \
+This creates an **explicit integration point** in history regardless of whether it is technically necessary.
 
 ```bash
 git merge --no-ff feature/user-auth
