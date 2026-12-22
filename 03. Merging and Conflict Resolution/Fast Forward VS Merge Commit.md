@@ -94,6 +94,8 @@ Here `H` has two incoming edges: from `D` and from `F`, representing the merge c
 
 ## Recommendation
 
-For data engineering teams working on shared repositories, use `--no-ff` for feature branches merged to main. The merge commit provides clear boundaries between pipeline changes. Use fast-forward for trivial fixes or documentation updates where the overhead of a merge commit adds no value.
-
-Document your team's preference in the contributing guide. Enforce it through branch protection rules if your platform supports requiring merge commits or preventing them.
+- For data engineering teams working on shared repositories, use `--no-ff` for feature branches merged to main.
+- The merge commit provides clear boundaries between pipeline changes.
+- Use fast-forward for trivial fixes or documentation updates where the overhead of a merge commit adds no value.
+- Document your team's preference in the contributing guide.
+- Enforce it through branch protection rules if your platform supports requiring merge commits or preventing them.
