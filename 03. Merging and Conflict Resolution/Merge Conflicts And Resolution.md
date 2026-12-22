@@ -1,4 +1,5 @@
 # Merge Conflicts and Resolution
+<img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/3baeec76-6030-4bd1-b0c2-f007af83bb9d" />
 
 ## Why Conflicts Occur
 
