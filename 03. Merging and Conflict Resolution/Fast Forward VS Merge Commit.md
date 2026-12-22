@@ -29,7 +29,10 @@ This creates an **explicit integration point** in history regardless of whether 
 git merge --no-ff feature/user-auth
 ```
 
-Conversely, you can prevent merge commits and force fast-forward only by using `--ff-only`. If fast-forward is not possible, the merge fails entirely.
+Conversely, you can prevent merge commits and force fast-forward only by using `--ff-only`. 
+
+>[!Tip]
+>If fast-forward is not possible, the merge fails entirely.
 
 ```bash
 git merge --ff-only feature/user-auth
