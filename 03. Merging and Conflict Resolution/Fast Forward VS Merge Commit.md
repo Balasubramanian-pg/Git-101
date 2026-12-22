@@ -70,19 +70,27 @@ git merge --ff-only feature/user-auth
 
 ## Visual Comparison
 
-Fast-forward history looks like a straight line:
-```
-A - B - C - D - E (main)
-            \
-             F - G (feature, then main points here too)
+Here are two separate Mermaid diagrams using `flowchart LR` to mirror the process closely .
+
+### 1. Fast-forward-style diagram
+
+```mermaid
+flowchart LR
+    A["A"] --> B["B"] --> C["C"] --> D["D"] --> E["E (main)"]
+    D --> F["F"] --> G["G (feature, then main points here too)"]
 ```
 
-Merge commit history shows the fork:
+### 2. Merge commit diagram
+
+```mermaid
+flowchart LR
+    A["A"] --> B["B"] --> C["C"] --> D["D"]
+    D --> E["E"] --> F["F (feature)"]
+    D --> H["H (main, merge commit)"]
+    F --> H
 ```
-A - B - C - D - H (main, H is merge commit)
-            \   /
-             E - F (feature)
-```
+
+Here `H` has two incoming edges: from `D` and from `F`, representing the merge commit.
 
 ## Recommendation
 
