@@ -78,6 +78,9 @@ git push origin --delete feature/old-feature
 
 ## 8. Troubleshooting
 
-If push fails due to non-fast-forward errors, fetch and integrate remote changes before retrying. If you accidentally force pushed to a shared branch, notify the team immediately. Provide the commit hash of the previous state so others can recover. Use reflog to find lost commits if needed.
-
-If pull results in unexpected merges, check your Git configuration. Ensure `pull.rebase` is set according to team preference. Some teams prefer rebasing by default to maintain linear history. Others prefer merging to preserve exact chronological order.
+1. If push fails due to non-fast-forward errors, fetch and integrate remote changes before retrying.
+2. If you accidentally force pushed to a shared branch, notify the team immediately.
+3. Provide the commit hash of the previous state so others can recover. Use reflog to find lost commits if needed.
+4. If pull results in unexpected merges, check your Git configuration.
+5. Ensure `pull.rebase` is set according to team preference.
+6. Some teams prefer rebasing by default to maintain linear history. Others prefer merging to preserve exact chronological order.
