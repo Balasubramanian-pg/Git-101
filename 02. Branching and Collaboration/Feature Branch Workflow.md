@@ -15,7 +15,7 @@ Work on isolated branches. Never commit directly to main or develop. Each featur
 
 ## Lifecycle
 
-**Creation**: Branch from an up to date main branch. Verify you have the latest changes before starting work to minimize future merge conflicts.
+1. **Creation**: Branch from an up to date main branch. Verify you have the latest changes before starting work to minimize future merge conflicts.
 
 ```bash
 git checkout main
@@ -23,13 +23,13 @@ git pull origin main
 git checkout -b feature/user-profile-api
 ```
 
-**Development**: Commit frequently with clear messages. Each commit should represent a logical unit of work. Do not bundle unrelated changes into single commits. Push to remote regularly for backup and visibility even if the work is incomplete.
+2. **Development**: Commit frequently with clear messages. Each commit should represent a logical unit of work. Do not bundle unrelated changes into single commits. Push to remote regularly for backup and visibility even if the work is incomplete.
 
-**Synchronization**: If the feature takes multiple days, sync with main periodically. Fetch and merge or rebase to incorporate changes other developers have made. This surfaces conflicts early when they are easier to resolve rather than accumulating them until merge time.
+3. **Synchronization**: If the feature takes multiple days, sync with main periodically. Fetch and merge or rebase to incorporate changes other developers have made. This surfaces conflicts early when they are easier to resolve rather than accumulating them until merge time.
 
-**Completion**: Ensure tests pass. Update documentation if the feature changes interfaces or behavior. Open a pull request targeting the appropriate integration branch. Include context about what changed and why. Link related tickets.
+4. **Completion**: Ensure tests pass. Update documentation if the feature changes interfaces or behavior. Open a pull request targeting the appropriate integration branch. Include context about what changed and why. Link related tickets.
 
-**Review and Merge**: Address reviewer feedback. Push additional commits to the same branch. Once approved, merge using the team's preferred strategy. Delete the branch after successful merge to keep the repository clean.
+5. **Review and Merge**: Address reviewer feedback. Push additional commits to the same branch. Once approved, merge using the team's preferred strategy. Delete the branch after successful merge to keep the repository clean.
 
 ## Integration Strategy
 
