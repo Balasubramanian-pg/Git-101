@@ -10,7 +10,13 @@ Git is **distributed**.
 >[!Note]
 >They are copies of your repository hosted on another machine, typically a service like GitHub or GitLab.
 
-Remotes are not special. They are simply other Git repositories you have agreed to synchronize with. You can have multiple remotes. You can push to some and pull from others. The default remote is named `origin`. This is a convention, not a rule. You can name remotes anything that helps you track their purpose.
+Remotes are not special. 
+- They are simply other Git repositories you have agreed to synchronize with.
+- You can have multiple remotes.
+- You can push to some and pull from others.
+- The default remote is named `origin`.
+- This is a convention, not a rule.
+- You can name remotes anything that helps you track their purpose.
 
 ## Managing Remotes
 
