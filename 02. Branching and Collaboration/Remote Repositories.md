@@ -26,13 +26,14 @@ List configured remotes to see their names and URLs.
 git remote -v
 ```
 
-Add a new remote when you need to synchronize with a different repository. This is common in fork-based workflows where you push to your fork but pull from the upstream project.
+Add a new remote when you need to synchronize with a different repository. This is common in **fork-based workflows** where you push to your fork but pull from the upstream project.
 
 ```bash
 git remote add upstream https://github.com/original-owner/repo.git
 ```
 
-Remove a remote when it is no longer needed. This does not affect the remote repository itself, only your local configuration.
+- Remove a remote when it is no longer needed.
+- This does not affect the remote repository itself, only your local configuration.
 
 ```bash
 git remote remove old-remote
