@@ -78,8 +78,13 @@ This two-step process ensures that the parent repository points to a known, stab
 
 ## Best Practices
 
-Document submodule usage clearly. Explain why submodules are used instead of alternatives. Provide instructions for initialization and updates in the README. New contributors often struggle with submodules due to unfamiliarity.
-
-Pin specific commits rather than tracking branches. This ensures reproducible builds. Everyone cloning the repository gets the exact same version. Update the pinned commit deliberately after testing compatibility.
-
-Automate submodule management in CI/CD pipelines. Ensure submodules are initialized and updated before building or testing. Fail builds if submodule updates introduce breaking changes. This catches integration issues early.
+1. Document submodule usage clearly.
+2. Explain why submodules are used instead of alternatives.
+3. Provide instructions for initialization and updates in the README.
+4. New contributors often struggle with submodules due to unfamiliarity.
+5. Pin specific commits rather than tracking branches.
+6. This ensures reproducible builds. Everyone cloning the repository gets the exact same version.
+7. Update the pinned commit deliberately after testing compatibility.
+8. Automate submodule management in CI/CD pipelines.
+9. Ensure submodules are initialized and updated before building or testing.
+10. Fail builds if submodule updates introduce breaking changes. This catches integration issues early.
