@@ -43,9 +43,13 @@ d. Consistency within the team matters more than the specific technique.<br>
 
 ## Handling Long Running Features
 
-Features spanning weeks risk significant drift from main. Break them into smaller sub-features that can be merged incrementally. Use feature flags to hide incomplete functionality from users while allowing the code to exist in main. This reduces merge conflict surface area and keeps the feature branch short lived.
+1. Features spanning weeks risk significant drift from main.
+2. Break them into smaller sub-features that can be merged incrementally.
+3. Use feature flags to hide incomplete functionality from users while allowing the code to exist in main.
+4. This reduces merge conflict surface area and keeps the feature branch short lived.
 
-If incremental merging is not possible, rebase onto main at least weekly. Resolve conflicts as they arise rather than letting them accumulate. Communicate with the team about your long running branch so others can coordinate around your changes.
+>[!Note]
+>If incremental merging is not possible, **rebase onto main at least weekly**. Resolve conflicts as they arise rather than letting them accumulate. Communicate with the team about your long running branch so others can coordinate around your changes.
 
 ## Remote Collaboration
 
