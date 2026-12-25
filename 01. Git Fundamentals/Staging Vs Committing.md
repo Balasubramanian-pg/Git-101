@@ -10,15 +10,26 @@ The staging area exists because **Git separates the act of selecting changes fro
 
 ## When to Stage
 
-Stage changes when they form a coherent logical unit. A bug fix affecting three files should be staged together. A refactor touching ten files should be staged together if the refactor is a single conceptual operation. The staging area allows you to assemble these units from across your working directory.
+Stage changes when they form a coherent logical unit. 
+- A bug fix affecting three files should be staged together.
+- A refactor touching ten files should be staged together if the refactor is a single conceptual operation.
+- The staging area allows you to assemble these units from across your working directory.
 
-Use staging to separate unrelated modifications made during the same editing session. You might fix a typo in documentation while debugging a complex algorithm. These changes share no logical connection. Stage the documentation fix, commit it, then stage the algorithm fix and commit separately. This creates a history where each entry has a clear purpose.
+Use staging to separate unrelated modifications made during the same editing session. 
+- You might fix a typo in documentation while debugging a complex algorithm.
+- These changes share no logical connection. Stage the documentation fix, commit it, then stage the algorithm fix and commit separately. This creates a history where **each entry has a clear purpose**.
 
-Stage partial file changes using interactive mode. A single file may contain both a feature addition and a cleanup of old code. Interactive staging lets you select specific hunks within that file. Stage the feature, commit. Stage the cleanup, commit. This level of control prevents bundling distinct concerns simply because they happen to reside in the same file.
+Stage partial file changes using interactive mode. 
+- A single file may contain both a feature addition and a cleanup of old code.
+- Interactive staging lets you select specific hunks within that file.
+- Stage the feature, commit. Stage the cleanup, commit. This level of control prevents **bundling distinct concerns** simply because they happen to reside in the same file.
 
 ## When to Commit
 
-Commit when the staged changes represent a complete, testable state. The codebase should compile, pass tests, and function correctly at each commit point. Do not commit broken code unless you are explicitly marking a checkpoint for personal recovery purposes. Even then, use descriptive messages like "WIP: incomplete payment logic" to signal the state to anyone reviewing history.
+Commit when the staged changes represent a complete, testable state. 
+The codebase should compile, pass tests, and function correctly at each commit point. 
+- Do not commit broken code unless you are explicitly marking a checkpoint for personal recovery purposes.
+- Even then, use descriptive messages like "WIP: incomplete payment logic" to signal the state to anyone reviewing history.
 
 Commit frequently during active development. Each commit serves as a save point. If an experimental approach fails, you can revert to the last stable commit without losing hours of work. Frequent commits reduce the cost of mistakes. They also make it easier to identify when a regression was introduced by narrowing the search space between working and broken states.
 
