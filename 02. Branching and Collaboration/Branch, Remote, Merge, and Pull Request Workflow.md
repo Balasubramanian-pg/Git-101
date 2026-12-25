@@ -17,7 +17,8 @@ Keep branches short lived.
 
 ## Pushing to Remote
 
-Push your local branch to the remote repository to enable collaboration and backup. Set the upstream tracking reference on the first push so subsequent commands can omit the remote and branch name.
+- Push your local branch to the remote repository to enable collaboration and backup.
+- Set the upstream tracking reference on the first push so subsequent commands can omit the remote and branch name.
 
 ```bash
 git push -u origin feature/payment-integration
