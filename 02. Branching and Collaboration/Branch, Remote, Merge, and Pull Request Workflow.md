@@ -11,7 +11,9 @@ Use this command
 git checkout -b feature/payment-integration
 ```
 
-Keep branches short lived. Long running branches accumulate merge conflicts and drift from the main line of development. Rebase frequently if your task spans multiple days.
+Keep branches short lived. 
+- Long running branches accumulate merge conflicts and drift from the main line of development.
+- **Rebase frequently** if your task spans multiple days.
 
 ## Pushing to Remote
 
