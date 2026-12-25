@@ -7,7 +7,7 @@ Submodules allow one Git repository to exist as a subdirectory within another.
 - It stores a reference to a specific commit in the submodule’s external repository.
 - This creates a link between two independent histories without merging them.
 
-Use submodules when you need to include code from another project but want to maintain its separate versioning and issue tracking. Common scenarios include shared libraries, vendor dependencies, or documentation repositories referenced by multiple projects.
+Use submodules when you need to include code from another project but want to maintain its **separate versioning and issue tracking**. Common scenarios include shared libraries, vendor dependencies, or documentation repositories referenced by multiple projects.
 
 ## Initialization and Cloning
 
