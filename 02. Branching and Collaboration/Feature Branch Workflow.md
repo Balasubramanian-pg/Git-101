@@ -74,8 +74,13 @@ git fetch --prune
 
 ## Common Mistakes
 
-Committing directly to main bypasses review and testing safeguards. Resist the temptation even for trivial changes. The discipline of using branches for all work builds muscle memory for handling complex features.
+### 1. Committing directly to main bypasses review and testing safeguards. 
+- Resist the temptation even for trivial changes.
+- The discipline of using branches for all work builds muscle memory for handling complex features.
 
-Neglecting to sync with main leads to painful merge sessions. Regular integration keeps conflicts small and manageable.
+### 2. Neglecting to sync with main leads to painful merge sessions. 
+Regular integration keeps conflicts small and manageable.
 
-Keeping branches alive after merge clutters the repository. Delete promptly. If you need to reference old work, use tags or rely on Git's ability to find any commit by hash.
+### 3. Keeping branches alive after merge clutters the repository. 
+- Delete promptly.
+- If you need to reference old work, use tags or rely on Git's ability to find any commit by hash.
