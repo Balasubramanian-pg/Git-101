@@ -47,13 +47,17 @@ git remote rename origin main-repo
 
 ## Fetching and Pulling
 
-Fetching downloads changes from the remote without modifying your working directory. It updates remote-tracking branches like `origin/main`. This allows you to inspect changes before integrating them.
+Fetching downloads changes from the remote without modifying your working directory.
+- It updates remote-tracking branches like `origin/main`. 
+- This allows you to inspect changes before integrating them.
 
 ```bash
 git fetch origin
 ```
 
-Pulling combines fetching and merging. It downloads changes and immediately attempts to integrate them into your current branch. Use pull when you are ready to accept remote changes. Use fetch when you want to review first.
+Pulling combines fetching and merging. 
+- It downloads changes and immediately attempts to integrate them into your current branch.
+- Use pull when you are ready to accept remote changes. Use fetch when you want to review first.
 
 ```bash
 git pull origin main
@@ -61,7 +65,10 @@ git pull origin main
 
 ## Pushing Changes
 
-Pushing uploads your local commits to the remote. It updates the remote branch to match your local branch. Pushing fails if the remote has changes you do not have. You must pull or fetch and merge before pushing again.
+Pushing uploads your local commits to the remote. 
+- It updates the remote branch to match your local branch.
+- Pushing fails if the remote has changes you do not have.
+- You must pull or fetch and merge before pushing again.
 
 ```bash
 git push origin feature-branch
@@ -73,11 +80,17 @@ Set the upstream tracking reference on the first push to simplify future command
 git push -u origin feature-branch
 ```
 
-Force pushing overwrites remote history. Use it only on personal branches. Never force push to shared branches. It destroys work and breaks synchronization for teammates.
+Force pushing overwrites remote history. 
+- Use it only on personal branches.
+- Never force push to shared branches.
+- It destroys work and breaks synchronization for teammates.
 
 ## Upstream Tracking
 
-Upstream tracking links a local branch to a remote branch. Git uses this link to determine default behavior for push and pull. When you run `git pull` without arguments, Git knows which remote branch to fetch from. When you run `git push` without arguments, Git knows where to send your commits.
+Upstream tracking links a local branch to a remote branch. 
+- Git uses this link to determine default behavior for push and pull.
+- When you run `git pull` without arguments, Git knows which remote branch to fetch from.
+- When you run `git push` without arguments, Git knows where to send your commits.
 
 View tracking relationships with:
 
