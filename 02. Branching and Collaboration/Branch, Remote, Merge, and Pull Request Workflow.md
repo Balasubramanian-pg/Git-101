@@ -29,11 +29,17 @@ git push -u origin feature/payment-integration
 
 ## Merging Strategies
 
-Merging integrates completed work back into the target branch. Two common approaches exist.
+Merging integrates completed work back into the target branch. 
+To make this happen, Two common approaches exist.
 
-**Merge commit** preserves the full history of when integration occurred. It creates a dedicated commit linking two parent commits. This approach maintains chronological accuracy but can clutter the log with merge noise.
+1. **Merge commit** preserves the **full history** of when integration occurred.
 
-**Squash merge** condenses all branch commits into a single commit on the target branch. The result is a linear history where each commit represents a complete unit of work. Individual development steps are lost but the main branch remains clean.
+  a. It creates a dedicated commit linking two parent commits.<br> 
+  b. This approach maintains chronological accuracy but can clutter the log with merge noise.
+
+2. **Squash merge** condenses all branch commits into a single commit on the target branch.
+  a. The result is a linear history where each commit represents a complete unit of work.
+  b. Individual development steps are lost but the main branch remains clean.
 
 Choose based on team preference and project needs. Consistency matters more than the specific strategy selected.
 
