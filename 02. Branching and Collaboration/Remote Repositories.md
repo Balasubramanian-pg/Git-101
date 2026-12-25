@@ -114,9 +114,10 @@ git branch --set-upstream-to=origin/main main
 
 ## Troubleshooting
 
-If push fails due to non-fast-forward errors, fetch and integrate remote changes. If pull results in unexpected merges, check your configuration. Ensure you are pulling from the correct remote and branch.
-
-If a remote URL changes, update it locally.
+1. If push fails due to non-fast-forward errors, fetch and integrate remote changes.
+2. If pull results in unexpected merges, check your configuration.
+3. Ensure you are pulling from the correct remote and branch.
+4. If a remote URL changes, update it locally.
 
 ```bash
 git remote set-url origin new-url
