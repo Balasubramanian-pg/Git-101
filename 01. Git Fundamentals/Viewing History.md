@@ -75,13 +75,20 @@ git log --stat -n 5
 
 ## Blame and Annotation
 
-`git blame` attributes each line of a file to the commit that last modified it. This identifies who introduced specific logic and when. Use it to understand context before modifying code. Contact the author if the intent is unclear.
+`git blame` attributes each line of a file to the commit that last modified it. 
+- This identifies who introduced specific logic and when.
+- Use it to understand **context before modifying** code.
+- Contact the author if the intent is unclear.
 
 ```bash
 git blame path/to/file.py
 ```
 
-Blame can be misleading. It shows who moved the line, not who wrote it originally. Refactoring often shifts lines between files, changing blame attribution without changing logic. Use `--ignore-revs-file` to exclude known refactoring commits from blame calculation. This preserves original authorship information.
+Blame can be **misleading**. 
+- It shows who moved the line, not who wrote it originally.
+- Refactoring often shifts lines between files, changing blame attribution without changing logic.
+- Use `--ignore-revs-file` to exclude known refactoring commits from blame calculation.
+- This preserves original authorship information.
 
 ## Bisecting for Debugging
 
