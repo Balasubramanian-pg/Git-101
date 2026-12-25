@@ -57,7 +57,11 @@ git log --grep="PAY-142"
 
 ## Inspecting Changes
 
-Log shows metadata. Diff shows content. Combine them to understand both what happened and how. Use `-p` to include the full patch in log output. This is verbose but comprehensive for small changes.
+- Log shows metadata.
+- Diff shows content.
+- Combine them to understand both what happened and how.
+- Use `-p` to include the full patch in log output.
+- This is sometimes verbose but comprehensive for small changes.
 
 ```bash
 git log -p -n 3
