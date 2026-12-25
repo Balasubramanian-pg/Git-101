@@ -111,17 +111,32 @@ Bisect requires reproducible tests. Manual verification introduces human error. 
 
 ## Understanding Merge History
 
-Merge commits have multiple parents. Standard log follows only the first parent, creating a linear view that hides branch structure. Use `--first-parent` to see the main branch’s perspective. This shows when features were merged but not the internal commits of those features. Useful for high-level release notes.
+Merge commits have multiple parents. 
+- Standard log follows only the **first parent**, creating a linear view that hides branch structure.
+- Use `--first-parent` to see the main branch’s perspective.
+- This shows when features were merged but not the internal commits of those features.
+- Useful for high-level release notes.
 
-Use `--merges` to show only merge commits. This reveals integration points without noise from individual development commits. Analyze merge frequency to identify bottlenecks or overly long-lived branches.
+Use `--merges` to show only merge commits. 
+- This reveals **integration points** without noise from individual development commits.
+- Analyze **merge frequency** to identify bottlenecks or overly long-lived branches.
 
 ## Practical Workflows
 
-**Pre-review inspection**: Before reviewing a PR, check the author’s recent commit history. Look for patterns of small, focused commits versus large monolithic changes. This informs your review strategy.
+**1. Pre-review inspection**: 
+- Before reviewing a PR, check the author’s recent commit history.
+- Look for patterns of small, focused commits versus large monolithic changes.
+- This informs your review strategy.
 
-**Post-incident analysis**: After a production issue, trace the commits deployed in the problematic release. Identify which changes touched the affected modules. Correlate commit timestamps with incident onset.
+**2. Post-incident analysis**: 
+- After a production issue, trace the commits deployed in the problematic release.
+- Identify which changes touched the affected modules.
+- Correlate **commit timestamps** with incident onset.
 
-**Onboarding support**: New developers use history to understand system evolution. Show them how to filter by module and read commit messages for architectural decisions. History serves as documentation when maintained properly.
+**3. Onboarding support**: 
+- New developers use history to understand system evolution.
+- Show them how to filter by module and read commit messages for architectural decisions.
+- History serves as documentation when maintained properly.
 
 ## Limitations
 
