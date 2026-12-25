@@ -83,8 +83,6 @@ Some teams automate this through platform settings. Enable automatic deletion if
 
 ## Common Pitfalls
 
-Merging directly to main without a PR bypasses review and testing safeguards. Avoid this even for small changes. The overhead of a PR is minimal compared to the risk of unreviewed code.
-
-Neglecting to sync your branch with the target before opening a PR leads to surprise conflicts during review. Fetch and merge or rebase before requesting review to surface issues early.
-
-Treating PR approval as a formality rather than genuine review degrades code quality. Engage thoughtfully with feedback and ask clarifying questions when suggestions seem unclear.
+1. Merging directly to main without a PR bypasses review and testing safeguards. _Avoid this even for small changes_. The overhead of a PR is minimal compared to the risk of unreviewed code.
+2. Neglecting to sync your branch with the target before opening a PR leads to surprise conflicts during review. Fetch and merge or rebase before requesting review to surface issues early.
+3. Treating PR approval as a formality rather than genuine review degrades code quality. Engage thoughtfully with feedback and ask clarifying questions when suggestions seem unclear.
