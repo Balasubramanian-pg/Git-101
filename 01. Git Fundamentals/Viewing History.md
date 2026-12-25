@@ -37,7 +37,9 @@ git log --pretty=format:"%h - %an, %ar : %s"
 
 ## Filtering by Context
 
-History becomes useful when narrowed to relevant changes. Filter by author to trace a specific developer’s contributions. Filter by date range to isolate work during a sprint or incident window. Filter by file path to see evolution of a single module.
+History becomes useful when narrowed to relevant changes. Filter by author to trace a specific developer’s contributions. 
+- Filter by date range to isolate work during a sprint or incident window.
+- Filter by file path to see evolution of a single module.
 
 ```bash
 git log --author="Balu"
@@ -45,7 +47,9 @@ git log --since="2 weeks ago" --until="1 week ago"
 git log -- path/to/critical_module.py
 ```
 
-Search commit messages with `--grep`. Find all commits related to a ticket number or keyword. This locates implementation details when you know the intent but not the specific files changed.
+Search commit messages with `--grep`. 
+- Generally used to find all commits related to a ticket number or keyword.
+- This locates implementation details when you know the intent but not the specific files changed.
 
 ```bash
 git log --grep="PAY-142"
