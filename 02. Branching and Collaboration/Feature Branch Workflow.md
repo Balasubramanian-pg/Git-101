@@ -6,9 +6,12 @@ Work on isolated branches. Never commit directly to main or develop. Each featur
 
 ## Branch Naming
 
-Use consistent naming conventions that convey purpose and ownership. Common patterns include `feature/description`, `fix/issue-number`, or `experiment/concept`. Avoid generic names like `update` or `changes`. The name should allow someone scanning the remote repository to understand intent without opening the branch.
-
-Include ticket numbers when your team uses project management tools. `feature/PAY-142-payment-validation` links code to requirements explicitly.
+1. Use consistent naming conventions that convey purpose and ownership.
+2. Common patterns include `feature/description`, `fix/issue-number`, or `experiment/concept`.
+3. Avoid generic names like `update` or `changes`.
+4. The name should allow someone scanning the remote repository to understand intent without opening the branch.
+5. Include ticket numbers when your team uses project management tools.
+6. `feature/PAY-142-payment-validation` links code to requirements explicitly.
 
 ## Lifecycle
 
