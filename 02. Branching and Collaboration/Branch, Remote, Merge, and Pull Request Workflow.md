@@ -38,6 +38,7 @@ To make this happen, Two common approaches exist.
   b. This approach maintains chronological accuracy but can clutter the log with merge noise.
 
 2. **Squash merge** condenses all branch commits into a single commit on the target branch.
+   
   a. The result is a linear history where each commit represents a complete unit of work.
   b. Individual development steps are lost but the main branch remains clean.
 
