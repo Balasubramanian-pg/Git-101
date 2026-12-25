@@ -2,7 +2,12 @@
 
 ## Beyond the Linear Log
 
-`git log` is the entry point, but its default output hides more than it reveals. The raw list of commits tells you what changed, not why or how. Effective history inspection requires filtering, formatting, and understanding the graph structure. Git stores history as a directed acyclic graph. Branches are merely pointers into this graph. Viewing history means navigating the relationships between commits, not just reading them sequentially.
+`git log` is the entry point, but its default output hides more than it reveals. 
+- The raw list of commits tells you what changed, not why or how.
+- Effective history inspection requires filtering, formatting, and understanding the graph structure.
+- Git stores history as a **directed acyclic graph**.
+- Branches are merely **pointers** into this graph.
+- Viewing history means navigating the relationships between commits, not just reading them sequentially.
 
 ## Formatting for Clarity
 
