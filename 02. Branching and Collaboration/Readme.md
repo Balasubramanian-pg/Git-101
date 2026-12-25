@@ -1,3 +1,48 @@
+# 02. Branching and Collaboration
+
+## Lesson Notes
+
+- [Why Branches Matter](./Why%20Branches%20Matter.md)
+- [Branch, Remote, Merge, and Pull Request Workflow](./Branch,%20Remote,%20Merge,%20and%20Pull%20Request%20Workflow.md)
+- [Feature Branch Workflow](./Feature%20Branch%20Workflow.md)
+- [Remote Repositories](./Remote%20Repositories.md)
+- [Push, Pull, Fetch, Upstream Branches](./Push%20Pull%20Fetch%20Upstream%20Branches.md)
+- [Syncing Local Main With Remote](./Syncing%20Local%20Main%20With%20Remote.md)
+- [Submodules](./Submodules.md)
+
+## Git Functions Reference
+
+| Git Function | Used For | Used When | Lesson Mentioned |
+| :--- | :--- | :--- | :--- |
+| `git checkout <branch>` | Switches the working directory to an existing branch (e.g., `main` or `feature/user-auth`). | Moving between branches during development or before syncing/merging. | [Feature Branch Workflow](./Feature%20Branch%20Workflow.md), [Syncing Local Main With Remote](./Syncing%20Local%20Main%20With%20Remote.md) |
+| `git checkout -b <branch>` | Creates a new branch and immediately switches to it. | Starting isolated work on a new feature or submodule update. | [Branch, Remote, Merge, and Pull Request Workflow](./Branch,%20Remote,%20Merge,%20and%20Pull%20Request%20Workflow.md), [Feature Branch Workflow](./Feature%20Branch%20Workflow.md), [Submodules](./Submodules.md) |
+| `git branch -vv` | Lists local branches along with their configured upstream tracking branches. | Checking which remote branch each local branch tracks. | [Push, Pull, Fetch, Upstream Branches](./Push%20Pull%20Fetch%20Upstream%20Branches.md), [Remote Repositories](./Remote%20Repositories.md) |
+| `git branch --set-upstream-to=<remote>/<branch> <local>` | Links an existing local branch to a remote tracking branch. | Setting upstream tracking after creating a branch without `-u`. | [Remote Repositories](./Remote%20Repositories.md) |
+| `git branch -d <branch>` | Deletes a merged local branch safely. | Cleaning up local feature branches after they have been merged. | [Branch, Remote, Merge, and Pull Request Workflow](./Branch,%20Remote,%20Merge,%20and%20Pull%20Request%20Workflow.md), [Feature Branch Workflow](./Feature%20Branch%20Workflow.md) |
+| `git remote -v` | Lists configured remote repositories and their fetch/push URLs. | Verifying remote names and URLs after adding or updating a remote. | [Remote Repositories](./Remote%20Repositories.md) |
+| `git remote add <name> <url>` | Registers a new remote repository (e.g., `upstream`). | Tracking an original repository alongside your fork (`origin`). | [Remote Repositories](./Remote%20Repositories.md) |
+| `git remote remove <name>` | Removes a configured remote from the local repository. | Cleaning up an obsolete or unused remote. | [Remote Repositories](./Remote%20Repositories.md) |
+| `git remote rename <old> <new>` | Renames an existing remote reference. | Changing a remote alias (e.g., renaming `origin` to `main-repo`). | [Remote Repositories](./Remote%20Repositories.md) |
+| `git remote set-url <name> <new-url>` | Updates the URL of an existing remote. | Pointing a remote to a moved repository or switching between HTTPS/SSH. | [Remote Repositories](./Remote%20Repositories.md) |
+| `git fetch <remote>` | Downloads objects and references from a remote without modifying the working directory. | Safely inspecting incoming remote changes before merging or rebasing. | [Branch, Remote, Merge, and Pull Request Workflow](./Branch,%20Remote,%20Merge,%20and%20Pull%20Request%20Workflow.md), [Push, Pull, Fetch, Upstream Branches](./Push%20Pull%20Fetch%20Upstream%20Branches.md), [Remote Repositories](./Remote%20Repositories.md), [Syncing Local Main With Remote](./Syncing%20Local%20Main%20With%20Remote.md) |
+| `git fetch --prune` | Fetches updates and removes stale local remote-tracking refs deleted on the server. | Keeping local `origin/*` references clean after remote branches are deleted. | [Feature Branch Workflow](./Feature%20Branch%20Workflow.md) |
+| `git log HEAD..origin/main` | Shows commits present on `origin/main` that are not yet in local `HEAD`. | Reviewing incoming remote commits after `git fetch` and before merging. | [Push, Pull, Fetch, Upstream Branches](./Push%20Pull%20Fetch%20Upstream%20Branches.md), [Syncing Local Main With Remote](./Syncing%20Local%20Main%20With%20Remote.md) |
+| `git pull` / `git pull <remote> <branch>` | Fetches from the remote and immediately merges into the current branch. | Quickly updating your current branch with remote changes (prefer `fetch` + inspect when conflicts are likely). | [Feature Branch Workflow](./Feature%20Branch%20Workflow.md), [Push, Pull, Fetch, Upstream Branches](./Push%20Pull%20Fetch%20Upstream%20Branches.md), [Remote Repositories](./Remote%20Repositories.md), [Submodules](./Submodules.md), [Syncing Local Main With Remote](./Syncing%20Local%20Main%20With%20Remote.md) |
+| `git push <remote> <branch>` | Uploads local commits to the specified remote branch. | Sharing committed work with your team on a remote repository. | [Push, Pull, Fetch, Upstream Branches](./Push%20Pull%20Fetch%20Upstream%20Branches.md), [Remote Repositories](./Remote%20Repositories.md), [Submodules](./Submodules.md), [Syncing Local Main With Remote](./Syncing%20Local%20Main%20With%20Remote.md) |
+| `git push -u <remote> <branch>` | Pushes a branch and sets up upstream tracking in one step. | Publishing a new local branch for the first time so future bare `git pull`/`push` work. | [Branch, Remote, Merge, and Pull Request Workflow](./Branch,%20Remote,%20Merge,%20and%20Pull%20Request%20Workflow.md), [Push, Pull, Fetch, Upstream Branches](./Push%20Pull%20Fetch%20Upstream%20Branches.md), [Remote Repositories](./Remote%20Repositories.md) |
+| `git push <remote> --delete <branch>` | Deletes a branch from the remote repository. | Removing a feature branch remotely after its PR is merged. | [Branch, Remote, Merge, and Pull Request Workflow](./Branch,%20Remote,%20Merge,%20and%20Pull%20Request%20Workflow.md), [Feature Branch Workflow](./Feature%20Branch%20Workflow.md), [Push, Pull, Fetch, Upstream Branches](./Push%20Pull%20Fetch%20Upstream%20Branches.md) |
+| `git merge <branch>` | Integrates changes from another branch (e.g., `origin/main` or `main`) into the current branch. | Syncing local `main` with `origin/main` or updating a feature branch with `main`. | [Branch, Remote, Merge, and Pull Request Workflow](./Branch,%20Remote,%20Merge,%20and%20Pull%20Request%20Workflow.md), [Syncing Local Main With Remote](./Syncing%20Local%20Main%20With%20Remote.md) |
+| `git merge --abort` | Cancels an in-progress merge and restores the pre-merge state. | Backing out cleanly when a sync merge produces unexpected conflicts. | [Syncing Local Main With Remote](./Syncing%20Local%20Main%20With%20Remote.md) |
+| `git rebase <branch>` | Replays current branch commits on top of the target branch (e.g., `main`). | Keeping a feature branch up to date with linear history before merging. | [Syncing Local Main With Remote](./Syncing%20Local%20Main%20With%20Remote.md) |
+| `git add .` / `git add <submodule-dir>` | Stages changes in the working directory or updates a submodule pointer commit. | Staging resolved conflict edits or committing a new submodule reference in the parent repo. | [Branch, Remote, Merge, and Pull Request Workflow](./Branch,%20Remote,%20Merge,%20and%20Pull%20Request%20Workflow.md), [Submodules](./Submodules.md) |
+| `git commit` / `git commit -m "<message>"` | Records staged changes (including merge resolutions or submodule updates). | Finalizing conflict resolutions or updating the parent repo's submodule pointer. | [Branch, Remote, Merge, and Pull Request Workflow](./Branch,%20Remote,%20Merge,%20and%20Pull%20Request%20Workflow.md), [Submodules](./Submodules.md) |
+| `git clone --recurse-submodules <url>` | Clones a repository and initializes/updates all nested submodules at once. | Cloning a parent repo that depends on submodules in a single command. | [Submodules](./Submodules.md) |
+| `git submodule init` | Initializes local configuration for submodules listed in `.gitmodules`. | Setting up submodules after a standard (non-recursive) clone. | [Submodules](./Submodules.md) |
+| `git submodule update` | Checks out the exact submodule commits recorded in the parent repository. | Populating submodule files after `git submodule init`. | [Submodules](./Submodules.md) |
+| `git submodule update --remote` | Fetches and updates submodules to the latest commit on their tracked remote branch. | Pulling newer upstream commits for submodules into your project. | [Submodules](./Submodules.md) |
+
+---
+
 ## How Git Branches Actually Work Under the Hood
 
 A Git branch is **not** a copy of your working directory. It is a 41-byte text file inside `.git/refs/heads/` containing a single SHA-1 or SHA-256 commit hash. `HEAD` is a symbolic reference (usually pointing to `ref: refs/heads/<branch>`) that tells Git which branch your next commit will advance.

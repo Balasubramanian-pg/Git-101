@@ -1,3 +1,47 @@
+# 04. Advanced Git Workflows
+
+## Lesson Notes
+
+- [Undoing Changes Safely](./Undoing%20Changes%20Safely.md)
+- [Advanced Reset](./Advanced%20Reset.md)
+- [Cherry Pick](./Cherry%20Pick.md)
+- [GIT Hooks](./GIT%20Hooks.md)
+- [GIT Internals](./GIT%20Internals.md)
+- [Monorepo Strategies](./Monorepo%20Strategies.md)
+
+## Git Functions Reference
+
+| Git Function | Used For | Used When | Lesson Mentioned |
+| :--- | :--- | :--- | :--- |
+| `git restore <file>` / `git restore .` | Discards unstaged changes in the working directory for a file or everything. | Undoing unwanted local edits before staging (modern replacement for `git checkout --`). | [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git checkout -- <file>` | Discards unstaged working-directory modifications to a specific file. | Reverting a single file back to the last staged/committed state. | [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git checkout <branch>` | Switches to the target branch before applying cherry-picked commits. | Moving onto the destination branch (e.g., `main` or a release branch). | [Cherry Pick](./Cherry%20Pick.md) |
+| `git add <file>` / `git add .` | Stages changes, forgotten files, or resolved cherry-pick conflicts. | Preparing edits for a commit, amend, or continuing a cherry-pick. | [Cherry Pick](./Cherry%20Pick.md), [GIT Internals](./GIT%20Internals.md), [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git add -p` | Interactively stages individual hunks from modified files. | Selectively re-staging changes after a mixed reset. | [Advanced Reset](./Advanced%20Reset.md) |
+| `git commit --amend -m "<message>"` | Replaces the most recent commit with staged changes and/or an updated message. | Adding forgotten files or fixing a typo on an unpushed commit. | [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git reset --soft HEAD~1` | Moves `HEAD` back one commit while keeping changes staged. | Undoing the last commit to rework the message or squash commits. | [Advanced Reset](./Advanced%20Reset.md), [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git reset HEAD~1` | Mixed reset (default): moves `HEAD` back one commit and unstages changes while keeping working-tree edits. | Undoing a commit and re-selecting which hunks/files to stage. | [Advanced Reset](./Advanced%20Reset.md), [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git reset HEAD` / `git reset HEAD <file>` | Unstages all files or a specific file without altering working-directory edits. | Pulling accidentally staged files back out of the index. | [Advanced Reset](./Advanced%20Reset.md), [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git reset --hard HEAD~1` / `<commit-hash>` | Moves `HEAD`, clears the staging area, and overwrites the working directory. | Discarding recent local commits and all uncommitted edits permanently. | [Advanced Reset](./Advanced%20Reset.md), [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git reflog` | Shows the history of where `HEAD` and branch pointers used to point. | Finding lost commit hashes to recover from a destructive reset. | [Advanced Reset](./Advanced%20Reset.md), [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git reset --hard HEAD@{n}` | Restores `HEAD`, staging area, and working tree to the `n`-th prior reflog entry. | Recovering commits immediately after an accidental hard reset. | [Advanced Reset](./Advanced%20Reset.md), [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git revert <commit-hash>` | Creates a new commit that applies the inverse of a specified commit. | Safely undoing commits that have already been pushed to shared branches. | [Undoing Changes Safely](./Undoing%20Changes%20Safely.md) |
+| `git cherry-pick <commit-hash>` | Applies a specific commit's changes as a new commit on the current branch. | Backporting a hotfix or extracting a single commit across branches. | [Cherry Pick](./Cherry%20Pick.md) |
+| `git cherry-pick <start>..<end>` | Applies a range of commits sequentially onto the current branch. | Porting multiple consecutive commits from another branch. | [Cherry Pick](./Cherry%20Pick.md) |
+| `git cherry-pick --continue` | Finalizes and resumes cherry-picking after conflicts are resolved and staged. | Continuing after resolving a conflict during `git cherry-pick`. | [Cherry Pick](./Cherry%20Pick.md) |
+| `git cherry-pick --abort` | Cancels an in-progress cherry-pick and restores the pre-operation state. | Backing out cleanly when a cherry-pick causes unwanted conflicts. | [Cherry Pick](./Cherry%20Pick.md) |
+| `git show HEAD` | Displays the metadata and diff of the most recent commit. | Verifying the commit created after a cherry-pick. | [Cherry Pick](./Cherry%20Pick.md) |
+| `git diff <commit1> <commit2>` | Compares changes between two commits (e.g., original vs cherry-picked `HEAD`). | Confirming a cherry-picked commit matches the original changes. | [Cherry Pick](./Cherry%20Pick.md) |
+| `git diff --cached` / `--name-only` | Inspects staged content or lists only staged filenames (used inside hooks). | Blocking secrets or filtering file types (e.g., `*.sql`) in a `pre-commit` hook. | [GIT Hooks](./GIT%20Hooks.md), [GIT Internals](./GIT%20Internals.md) |
+| `git status` / `git diff` | High-level (porcelain) commands to inspect working tree and index state. | Checking repository state during daily workflows. | [GIT Internals](./GIT%20Internals.md) |
+| `git commit` / `git push` / `git merge` | Porcelain commands that build snapshots, publish refs, and combine histories. | Standard everyday version control operations built on plumbing commands. | [GIT Internals](./GIT%20Internals.md) |
+| `git gc` | Runs garbage collection to pack loose objects and remove unreachable ones. | Cleaning up and optimizing `.git/objects` storage. | [GIT Internals](./GIT%20Internals.md) |
+| `git hash-object` | Plumbing command that computes an object hash and optionally writes it to `.git/objects`. | Inspecting or creating Git objects directly under the hood. | [GIT Internals](./GIT%20Internals.md) |
+| `git cat-file` | Plumbing command that inspects the type, size, or content of a Git object. | Exploring blobs, trees, commits, and tags inside the object database. | [GIT Internals](./GIT%20Internals.md) |
+| `git update-ref` | Plumbing command that safely updates a branch or reference pointer to a commit hash. | Manipulating Git refs directly at the low level. | [GIT Internals](./GIT%20Internals.md) |
+
+---
+
 # Advanced Git Workflows — Explained
 
 ## 1. What is Advanced Git Workflow Management?

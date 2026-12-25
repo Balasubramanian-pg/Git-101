@@ -1,3 +1,25 @@
+# 06. Best Practices and Hygiene
+
+## Lesson Notes
+
+- [Small Atomic Commits](./Small%20Atomic%20Commits.md)
+- [Writing Useful Commit Messages](./Writing%20Useful%20Commit%20Messages.md)
+- [Keeping Main Stable](./Keeping%20Main%20Stable.md)
+- [Pull Request Merge Request Workflow](./Pull%20Request%20Merge%20Request%20Workflow.md)
+- [Code Review Basics](./Code%20Review%20Basics.md)
+- [Pull Request Review Etiquette](./Pull%20Request%20Review%20Etiquette.md)
+
+## Git Functions Reference
+
+| Git Function | Used For | Used When | Lesson Mentioned |
+| :--- | :--- | :--- | :--- |
+| `git add -p` | Interactively stages individual hunks within a modified file. | Splitting unrelated edits in the same file into small, atomic commits. | [Small Atomic Commits](./Small%20Atomic%20Commits.md) |
+| `git bisect` | Binary-searches commit history to locate the exact commit that introduced a bug. | Debugging regressions efficiently (works best when commits are small and atomic). | [Small Atomic Commits](./Small%20Atomic%20Commits.md) |
+| `git merge` | Integrates branch histories and records merge commits. | Combining reviewed branches where clear commit messages aid future readers. | [Writing Useful Commit Messages](./Writing%20Useful%20Commit%20Messages.md) |
+| `git revert` | Creates a new commit that undoes a previous commit's changes. | Rolling back a bad change cleanly on a shared branch. | [Writing Useful Commit Messages](./Writing%20Useful%20Commit%20Messages.md) |
+
+---
+
 # 06. Best Practices and Hygiene - Explained
 
 ## 1. What is Software Development Hygiene?

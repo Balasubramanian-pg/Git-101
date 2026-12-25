@@ -1,3 +1,31 @@
+# 05. Git for Data Engineering
+
+## Lesson Notes
+
+- [Git for Data Engineering: Code, Configs, DAGs, dbt Models, SQL, Tests, Docs](./Git%20for%20Data%20Engineering:%20Code,%20Configs,%20DAGs,%20dbt%20Models,%20SQL,%20Tests,%20Docs.md)
+- [What To Commit](./What%20To%20Commit.md)
+- [What Never To Commit](./What%20Never%20To%20Commit.md)
+- [GitIgnore Basics](./GitIgnore%20Basics.md)
+- [Gitignore For Data Projects](./Gitignore%20For%20Data%20Projects.md)
+- [Secrets Management](./Secrets%20Management.md)
+- [Notebook Hygiene](./Notebook%20Hygiene.md)
+- [When To Use Dvc Or Git Lfs](./When%20To%20Use%20Dvc%20Or%20Git%20Lfs.md)
+- [Repo Structure](./Repo%20Structure/Readme.md)
+
+## Git Functions Reference
+
+| Git Function | Used For | Used When | Lesson Mentioned |
+| :--- | :--- | :--- | :--- |
+| `git rm --cached <file>` | Stops tracking an already-committed file while keeping it on disk. | After adding an already-tracked file (e.g., logs or `.env`) to `.gitignore`. | [GitIgnore Basics](./GitIgnore%20Basics.md) |
+| `git config --global core.excludesFile ~/.gitignore_global` | Sets a global `.gitignore` file applied across all local repositories. | Ignoring OS/editor artifacts (like `.DS_Store` or `.vscode/`) globally. | [GitIgnore Basics](./GitIgnore%20Basics.md) |
+| `git check-ignore -v <filename>` | Shows which `.gitignore` file and rule line is ignoring a given file. | Debugging why a file is unexpectedly ignored or not ignored by Git. | [GitIgnore Basics](./GitIgnore%20Basics.md) |
+| `git config filter.nbstripout.clean '...'` | Configures a Git clean filter to automatically strip Jupyter notebook outputs before staging. | Enforcing clean, diff-friendly notebook commits automatically. | [Notebook Hygiene](./Notebook%20Hygiene.md) |
+| `git filter-branch` | Rewrites repository history to scrub files or strings across past commits (legacy; note `git filter-repo` below). | Attempting to purge accidentally committed secrets from history (always rotate the secret first). | [Secrets Management](./Secrets%20Management.md) |
+| `git status` | Verifies which files are tracked, modified, staged, or untracked/ignored. | Confirming only intended code/configs (and no data/secrets) are ready to commit. | [What To Commit](./What%20To%20Commit.md) |
+| `git add` / `git commit` / `git push` | Standard staging, committing, and pushing workflow (works seamlessly with Git LFS pointer files). | Tracking source code and LFS/DVC pointer files in the repository. | [When To Use Dvc Or Git Lfs](./When%20To%20Use%20Dvc%20Or%20Git%20Lfs.md) |
+
+---
+
 # Git Practices in Data Engineering
 
 ## 1. What is Version Control for Data Projects

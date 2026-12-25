@@ -1,3 +1,44 @@
+# 03. Merging and Conflict Resolution
+
+## Lesson Notes
+
+- [Merging Branches](./Merging%20Branches.md)
+- [Fast Forward vs Merge Commit](./Fast%20Forward%20VS%20Merge%20Commit.md)
+- [Merge Conflicts and Resolution](./Merge%20Conflicts%20And%20Resolution.md)
+- [Basic Conflict Resolution in a Team Context](./Basic%20Conflict%20Resolution%20in%20a%20Team%20Context.md)
+- [Rebase](./Rebase.md)
+
+## Git Functions Reference
+
+| Git Function | Used For | Used When | Lesson Mentioned |
+| :--- | :--- | :--- | :--- |
+| `git checkout <branch>` | Switches to the target branch (e.g., `main` or `feature/user-auth`). | Preparing to merge into `main` or rebase a feature branch. | [Merging Branches](./Merging%20Branches.md), [Rebase](./Rebase.md) |
+| `git fetch origin` | Downloads remote updates without modifying local files. | Getting the latest remote refs before merging or pulling. | [Merge Conflicts and Resolution](./Merge%20Conflicts%20And%20Resolution.md), [Merging Branches](./Merging%20Branches.md) |
+| `git pull origin main` | Fetches and merges the latest `origin/main` into local `main`. | Updating local `main` before merging a feature branch. | [Merging Branches](./Merging%20Branches.md) |
+| `git merge <branch>` | Integrates changes from another branch into the current branch. | Merging a completed feature branch or `origin/main`. | [Merge Conflicts and Resolution](./Merge%20Conflicts%20And%20Resolution.md), [Merging Branches](./Merging%20Branches.md) |
+| `git merge --no-ff <branch>` | Always creates a merge commit, even when fast-forward is possible. | Preserving feature branch grouping/boundaries in history. | [Fast Forward vs Merge Commit](./Fast%20Forward%20VS%20Merge%20Commit.md) |
+| `git merge --ff-only <branch>` | Only completes the merge if it can fast-forward cleanly. | Enforcing a strictly linear history without merge commits. | [Fast Forward vs Merge Commit](./Fast%20Forward%20VS%20Merge%20Commit.md) |
+| `git merge --abort` | Aborts an in-progress merge and restores the pre-merge state. | Backing out of a merge conflict to restart or rethink the approach. | [Merge Conflicts and Resolution](./Merge%20Conflicts%20And%20Resolution.md) |
+| `git add <file>` / `git add .` | Marks conflicted files as resolved after editing out conflict markers. | Finalizing conflict resolution during a merge or rebase. | [Merge Conflicts and Resolution](./Merge%20Conflicts%20And%20Resolution.md), [Rebase](./Rebase.md) |
+| `git commit` | Creates the merge commit once all conflicts are resolved and staged. | Completing a merge after resolving conflicts. | [Merge Conflicts and Resolution](./Merge%20Conflicts%20And%20Resolution.md) |
+| `git config --global merge.tool <tool>` | Sets the default visual merge tool (e.g., `vscode`). | Configuring a graphical editor to help resolve complex conflicts. | [Merge Conflicts and Resolution](./Merge%20Conflicts%20And%20Resolution.md) |
+| `git push origin main` | Uploads merged commits on local `main` to the remote repository. | Publishing a completed merge to `origin`. | [Merging Branches](./Merging%20Branches.md) |
+| `git branch -d <branch>` | Safely deletes a merged local branch. | Cleaning up a feature branch locally after merging. | [Merging Branches](./Merging%20Branches.md) |
+| `git push origin --delete <branch>` | Deletes a branch from the remote repository. | Removing the remote feature branch after merging. | [Merging Branches](./Merging%20Branches.md) |
+| `git log` / `git log --oneline` | Displays commit history (compactly with `--oneline`). | Checking history structure before/after a merge or rebase. | [Fast Forward vs Merge Commit](./Fast%20Forward%20VS%20Merge%20Commit.md), [Rebase](./Rebase.md) |
+| `git log --merge` | Lists commits that are involved in an active merge conflict. | Understanding why a merge conflict occurred. | [Merging Branches](./Merging%20Branches.md) |
+| `git revert -m 1 <merge-commit-hash>` | Creates a new commit that undoes a merge commit relative to parent `1`. | Safely rolling back a bad merge already pushed to a shared branch. | [Merging Branches](./Merging%20Branches.md) |
+| `git rebase <branch>` | Replays commits from the current branch onto the tip of `<branch>`. | Moving a feature branch onto the latest `main` for a linear history. | [Rebase](./Rebase.md) |
+| `git rebase --continue` | Resumes an in-progress rebase after resolving and staging conflicts. | Advancing to the next commit during a conflicting rebase. | [Rebase](./Rebase.md) |
+| `git rebase --abort` | Cancels an in-progress rebase and restores the branch to its original state. | Stopping a rebase cleanly when conflicts become too complex. | [Rebase](./Rebase.md) |
+| `git rebase --skip` | Skips the current conflicting commit and continues rebasing. | Dropping a commit whose changes are already present or unnecessary. | [Rebase](./Rebase.md) |
+| `git rebase -i HEAD~<N>` | Opens interactive rebase to reorder, edit, or squash the last `N` commits. | Cleaning up local commit history before opening a pull request. | [Rebase](./Rebase.md) |
+| `git bisect` | Binary-searches history to find the commit that introduced a bug. | Debugging regressions in a clean, linear (rebased) history. | [Rebase](./Rebase.md) |
+| `git reflog` | Lists recent positions of `HEAD` and branch tips. | Locating the pre-rebase commit hash when recovering from a mistake. | [Rebase](./Rebase.md) |
+| `git reset --hard HEAD@{n}` | Resets `HEAD`, index, and working directory to a previous reflog entry. | Recovering a branch after a botched rebase. | [Rebase](./Rebase.md) |
+
+---
+
 Merging combines the histories of two branches into a single timeline, and **conflict resolution** is what you do when Git cannot automatically decide which edits to keep. Most merges finish cleanly; conflicts only happen when two histories diverge on overlapping lines, file modes, or rename/delete operations.
 
 ## How Git Computes a Merge
