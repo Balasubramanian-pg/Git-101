@@ -49,4 +49,10 @@ Treat staging as a drafting table. Treat committing as publishing. The disciplin
 
 ## Practical Workflow
 
-Modify files in your working directory. Review changes with `git status` and `git diff`. Select related changes with `git add`. Verify the selection with `git diff --cached`. Commit with a descriptive message. Repeat. This cycle creates a deliberate rhythm where each step has a clear purpose. Skipping steps leads to accidental inclusions or vague commit messages.
+1. Modify files in your working directory.
+2. Review changes with `git status` and `git diff`.
+3. Select related changes with `git add`.
+4. Verify the selection with `git diff --cached`.
+5. Commit with a descriptive message.
+6. Repeat.
+This cycle creates a deliberate rhythm where each step has a clear purpose. Skipping steps leads to accidental inclusions or vague commit messages.
