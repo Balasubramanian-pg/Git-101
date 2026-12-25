@@ -33,7 +33,10 @@ git checkout -b feature/user-profile-api
 
 ## Integration Strategy
 
-Choose between merging and rebasing based on team preference. Merging preserves the exact history of when work happened. Rebasing creates a cleaner linear history by replaying commits on top of the latest main. Both approaches work. Consistency within the team matters more than the specific technique.
+a. Choose between **merging and rebasing** based on team preference. 
+b. Merging preserves the exact history of when work happened. 
+c. Rebasing creates a cleaner linear history by replaying commits on top of the latest main. Both approaches work. 
+d. Consistency within the team matters more than the specific technique.
 
 If rebasing, do it locally before opening the PR or during review. Never rebase branches that others are actively working on. Rewriting shared history causes confusion and forces teammates to recover their work.
 
