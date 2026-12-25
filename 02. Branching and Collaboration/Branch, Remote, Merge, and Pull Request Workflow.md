@@ -2,8 +2,11 @@
 
 ## Local Branch Creation
 
-Start work by creating a branch from an up to date main or develop branch. Name it descriptively using team conventions such as feature/user-auth or fix/login-timeout. This isolates your changes and prevents disruption to the primary codebase.
+1. Start work by creating a branch from an up to date main or develop branch.
+2. Name it descriptively using team conventions such as feature/user-auth or fix/login-timeout.
+3. This isolates your changes and prevents disruption to the primary codebase.
 
+Use this command
 ```bash
 git checkout -b feature/payment-integration
 ```
