@@ -140,4 +140,9 @@ Use `--merges` to show only merge commits.
 
 ## Limitations
 
-History does not capture intent beyond what was written in messages. Poor messages render history opaque. History does not show deleted code unless you specifically search for it. History does not reflect runtime behavior or performance characteristics. It is a record of changes, not a guarantee of correctness. Use it as one tool among many for understanding the codebase.
+1. History does not capture **intent** beyond what was written in messages.
+2. Poor messages render history **opaque**.
+3. History does not show deleted code unless you specifically search for it.
+4. History does not reflect runtime behavior or performance characteristics.
+5. It is a record of changes, not a guarantee of correctness.
+6. Use it as one tool among many for understanding the codebase.
