@@ -92,7 +92,12 @@ Blame can be **misleading**.
 
 ## Bisecting for Debugging
 
-When a bug appears but its origin is unknown, `git bisect` performs a binary search through history. Mark a known good commit and a known bad commit. Git checks out intermediate commits automatically. You test each one and report pass or fail. Git narrows the search space logarithmically. A bug introduced thousands of commits ago can be isolated in fewer than twenty steps.
+When a bug appears but its origin is unknown, `git bisect` performs a binary search through history. 
+- This helps us to Mark a known good commit and a known bad commit.
+- Git checks out intermediate commits automatically.
+- You test each one and report pass or fail.
+- Git narrows the search space **logarithmically**.
+- A bug introduced thousands of commits ago can be isolated in **fewer than twenty steps**.
 
 ```bash
 git bisect start
