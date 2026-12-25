@@ -11,7 +11,10 @@
 
 ## Formatting for Clarity
 
-The default log includes full commit messages, author names, and dates. This verbosity slows scanning. Use `--oneline` to compress each commit into a single line showing the hash prefix and subject line. This allows rapid traversal of large histories.
+The default log includes full commit messages, author names, and dates. This verbosity slows scanning. 
+
+>[!Tip]
+>Use `--oneline` to compress each commit into a single line showing the hash prefix and subject line. This allows rapid traversal of large histories.
 
 ```bash
 git log --oneline
