@@ -20,7 +20,10 @@ The default log includes full commit messages, author names, and dates. This ver
 git log --oneline
 ```
 
-Add `--graph` to visualize branch topology. ASCII characters represent merge points and divergences. Combine with `--all` to see every branch, not just the current one. This reveals when features were integrated and how parallel work converged.
+>[!Tip]
+> Add `--graph` to visualize branch topology.
+
+ASCII characters represent merge points and divergences. Combine with `--all` to see every branch, not just the current one. This reveals when features were integrated and how parallel work converged.
 
 ```bash
 git log --oneline --graph --all
