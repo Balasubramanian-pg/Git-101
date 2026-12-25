@@ -24,7 +24,8 @@ Keep branches short lived.
 git push -u origin feature/payment-integration
 ```
 
-Force pushing should be reserved for personal branches that have not been shared. Never force push to shared branches as it rewrites history for everyone else.
+- Force pushing should be reserved for personal branches that have not been shared.
+- Never force push to shared branches as it rewrites history for everyone else.
 
 ## Merging Strategies
 
