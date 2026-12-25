@@ -39,7 +39,7 @@ To make this happen, Two common approaches exist.
 
 2. **Squash merge** condenses all branch commits into a single commit on the target branch.
    
-  a. The result is a linear history where each commit represents a complete unit of work.
+  a. The result is a linear history where each commit represents a complete unit of work.<br>
   b. Individual development steps are lost but the main branch remains clean.
 
 Choose based on team preference and project needs. Consistency matters more than the specific strategy selected.
