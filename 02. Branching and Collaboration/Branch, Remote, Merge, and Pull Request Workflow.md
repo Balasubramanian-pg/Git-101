@@ -46,11 +46,15 @@ Choose based on team preference and project needs. Consistency matters more than
 
 ## Pull Requests
 
-A pull request is a review and discussion mechanism that wraps the merge process. It provides space for code review, automated testing, and documentation before changes enter the main branch.
-
-Open the PR while your work is still fresh. Include context about what changed and why. Link relevant tickets or design documents. Reviewers need this information to evaluate whether the implementation matches intent.
-
-Address feedback promptly. Push additional commits to the same branch rather than opening new PRs. Most platforms update the existing PR automatically.
+A pull request is a review and discussion mechanism that wraps the merge process. 
+- It provides space for code review, automated testing, and documentation before changes enter the main branch.
+- Open the PR while your work is still fresh.
+- Include context about what changed and why. 
+- Link relevant tickets or design documents. 
+- Reviewers need this information to evaluate whether the implementation matches intent.
+- Address feedback promptly.
+- Push additional commits to the same branch rather than opening new PRs.
+- Most platforms update the existing PR automatically.
 
 ## Handling Conflicts During Merge
 
