@@ -117,3 +117,9 @@ To abandon before committing, run `git merge --abort`.
 * **Use `rerere` cautiously:** `git config rerere.enabled true` remembers past conflict resolutions and reuses them—great for repeated rebases, risky if an earlier resolution had a bug.
 * **Undo an uncommitted merge:** `git merge --abort` (or `git reset --merge` if you want to keep working-tree edits clear of merge state).
 * **Undo a committed merge on `main`:** `git revert -m 1 <merge-commit-sha>` reverts back to parent `1` (`main`). Because Git remembers the merge happened, re-merging that same feature branch later usually requires reverting the revert first.
+
+---
+
+## Connected in Github-101
+
+- [Merge Conflicts and Merge Strategies](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/merge-conflicts-and-strategies.md)
