@@ -90,3 +90,9 @@ Use Git tags for release versioning. Tag stable states of your data platform. Th
 **Neglecting dependency tracking**: dbt handles model dependencies through `ref()`. Custom scripts often lack explicit dependency declarations. Document upstream and downstream dependencies in code comments or external metadata systems.
 
 **Overlooking access control**: Git repositories may contain references to sensitive tables or PII fields. Ensure repository access aligns with data access policies. Audit who can view and modify critical pipeline code.
+
+---
+
+## Connected in Github-101
+
+- [Databricks Asset Bundles](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/infrastructure/databricks-asset-bundles.md)
