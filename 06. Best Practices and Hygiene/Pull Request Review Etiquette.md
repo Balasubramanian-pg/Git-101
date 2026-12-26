@@ -48,4 +48,6 @@ Reflect on your own review patterns. Are you too lenient? Too critical? Do you f
 
 ## Connected in Github-101
 
-- [PR Files Changed Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/files-changed.md)
+- [PR Files Changed Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/files-changed.md) — Shows where respectful, constructive review etiquette happens in practice: inline comments, code suggestions, and resolving threads on diffs.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
