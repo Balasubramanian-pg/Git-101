@@ -164,4 +164,6 @@ Thumbs.db
 
 ## Connected in Github-101
 
-- [Test Data Management](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/testing/test-data-management.md)
+- [Test Data Management](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/testing/test-data-management.md) — Pairs ignoring bulky local CSV/Parquet extracts in Git with proper golden datasets and synthetic test-data practices in CI.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
