@@ -67,3 +67,9 @@ Update gitignore when tooling changes. Adding a new linter, test framework, or b
 **Missing nested directories**: `logs/` ignores a top-level logs directory but not `src/logs/`. Use `**/logs/` to match at any depth if needed.
 
 **Forgetting to commit gitignore**: An uncommitted gitignore file provides no protection for teammates. They will accidentally commit excluded files until they create their own local gitignore.
+
+---
+
+## Connected in Github-101
+
+- [File Tree and Explorer](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/file-tree-and-explorer.md)
