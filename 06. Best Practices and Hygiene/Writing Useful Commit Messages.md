@@ -61,5 +61,7 @@ Before committing, read your message aloud. Does it make sense to someone who ha
 
 ## Connected in Github-101
 
-- [Linking Branches and Pull Requests](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/issues/working-with-an-issue/linking-branches-and-prs.md)
-- [Release Strategy & Semantic Versioning](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/cicd/release-strategy.md)
+- [Linking Branches and Pull Requests](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/issues/working-with-an-issue/linking-branches-and-prs.md) — GitHub parses keywords like `Fixes #14` or `Closes #22` right inside commit and PR messages to automatically link and close Issues.
+- [Release Strategy & Semantic Versioning](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/cicd/release-strategy.md) — Clean conventional commit messages (`feat:`, `fix:`) power automated semantic versioning, release notes, and changelogs on GitHub.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
