@@ -45,3 +45,9 @@ Ignoring dependencies between changes. Some modifications inherently belong toge
 Treating atomicity as dogma rather than guidance. Perfect atomicity is aspirational. Pragmatic atomicity serves the team's needs. If splitting a change adds significant overhead without improving reviewability or debuggability, keep it together. The goal is maintainable history, not theoretical purity.
 
 Neglecting commit message quality. Small commits with vague messages provide little value. "Update config" tells reviewers nothing. "Increase Spark executor memory to 8GB for large join operations" explains the what and why. Invest time in messages proportional to the change's importance.
+
+---
+
+## Connected in Github-101
+
+- [PR Commits Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/commits.md)
