@@ -124,3 +124,10 @@ git remote set-url origin new-url
 ```
 
 Verify the change with `git remote -v`.
+
+---
+
+## Connected in Github-101
+
+- [The '<> Code' Button](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/code-button.md)
+- [Owner, Repository Name, and Visibility Badge](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/repository-header/visibility-and-breadcrumbs.md)
