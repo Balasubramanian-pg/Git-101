@@ -99,3 +99,9 @@ Here `H` has two incoming edges: from `D` and from `F`, representing the merge c
 - Use fast-forward for trivial fixes or documentation updates where the overhead of a merge commit adds no value.
 - Document your team's preference in the contributing guide.
 - Enforce it through branch protection rules if your platform supports requiring merge commits or preventing them.
+
+---
+
+## Connected in Github-101
+
+- [General: Pull Requests and Merge Options](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/general/pull-requests-and-merge-options.md)
