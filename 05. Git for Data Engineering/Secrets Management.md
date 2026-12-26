@@ -77,6 +77,8 @@ Monitor usage patterns for anomalous activity. Unexpected geographic locations, 
 
 ## Connected in Github-101
 
-- [Secret Scanning and Push Protection](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/security/secret-scanning.md)
-- [Secrets and Variables](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/security-and-secrets/secrets-and-variables.md)
-- [Secret Rotation Strategy](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/security/secret-rotation.md)
+- [Secret Scanning and Push Protection](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/security/secret-scanning.md) — Pairs local secret-hygiene rules with GitHub's automated Secret Scanning and Push Protection that catch leaked credentials before merge.
+- [Secrets and Variables](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/security-and-secrets/secrets-and-variables.md) — Shows the exact GitHub Settings UI where teams store API keys and tokens securely for Actions instead of hardcoding them in Git.
+- [Secret Rotation Strategy](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/security/secret-rotation.md) — Extends prevention into operational security — how teams rotate tokens safely with zero downtime if a credential expires or leaks.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
