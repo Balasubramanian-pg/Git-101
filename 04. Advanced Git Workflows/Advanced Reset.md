@@ -64,3 +64,9 @@ Reset rewrites history by moving the branch pointer backward. Revert creates a n
 ## Common Pitfall
 
 Running `git reset --hard` on a branch others are tracking causes divergence. Their next pull will fail or create messy merges. Coordinate with your team or use feature branches isolated from main development lines.
+
+---
+
+## Connected in Github-101
+
+- [Emergency Rollback Runbook](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/runbooks/emergency-rollback.md)
