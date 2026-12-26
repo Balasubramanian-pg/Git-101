@@ -89,4 +89,6 @@ git push origin --delete feature/old-feature
 
 ## Connected in Github-101
 
-- [Fork](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/repository-header/fork.md)
+- [Fork](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/repository-header/fork.md) — Explains how local `upstream` remotes and `git fetch` / `git pull` keep a forked GitHub repository in sync with the original project.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
