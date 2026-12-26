@@ -56,4 +56,6 @@ Celebrate stability achievements publicly. Teams maintaining high-quality main b
 
 ## Connected in Github-101
 
-- [Branches and Rulesets](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/code-and-automation/branches-and-rulesets.md)
+- [Branches and Rulesets](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/code-and-automation/branches-and-rulesets.md) — Shows the exact GitHub Settings guardrails (required reviews, passing CI checks, blocked direct pushes) that keep `main` deployable.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
