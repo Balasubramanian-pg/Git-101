@@ -82,3 +82,9 @@ Consider polyrepo if build times exceed acceptable thresholds despite optimizati
 Monorepos rot without active maintenance. Unused libraries accumulate. Deprecated pipelines linger. Documentation drifts. Establish regular cleanup cycles. Archive inactive projects. Remove dead code. Update shared dependencies proactively.
 
 Assign repository stewards responsible for overall health. They enforce standards, manage tooling upgrades, and coordinate large-scale refactoring. Without dedicated ownership, monorepos become dumping grounds for abandoned experiments.
+
+---
+
+## Connected in Github-101
+
+- [Reusable Workflows](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/cicd/reusable-workflows.md)
