@@ -46,3 +46,10 @@ Fundamentals of Git for Data Engineering
 - Advanced `reset`
 - Git internals
 - Monorepo strategies
+
+---
+
+## Connected in Github-101
+
+- [Github-101 Home](https://github.com/Balasubramanian-pg/Github-101/blob/main/README.md)
+- [GitHub User Interface Guide](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/README.md)
