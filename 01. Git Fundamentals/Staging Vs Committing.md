@@ -61,4 +61,6 @@ This cycle creates a deliberate rhythm where each step has a clear purpose. Skip
 
 ## Connected in Github-101
 
-- [File Actions and Web Editor](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/file-actions-and-editor.md)
+- [File Actions and Web Editor](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/file-actions-and-editor.md) — Contrasts local selective staging (`git add`) with GitHub's web editor, where saving immediately records a commit on the selected branch.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
