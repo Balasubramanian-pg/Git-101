@@ -93,4 +93,6 @@ This two-step process ensures that the parent repository points to a known, stab
 
 ## Connected in Github-101
 
-- [Dependency Graph](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/insights/dependency-graph.md)
+- [Dependency Graph](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/insights/dependency-graph.md) — Connects Git-level cross-repository references (submodules) with GitHub's higher-level visibility into what external code a repository relies on.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
