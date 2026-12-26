@@ -113,4 +113,6 @@ Understanding these states transforms Git from a mysterious black box into a pre
 
 ## Connected in Github-101
 
-- [File Actions and Web Editor](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/file-actions-and-editor.md)
+- [File Actions and Web Editor](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/file-actions-and-editor.md) — Editing a file directly in GitHub's browser creates a commit in one step — bypassing the local working directory and staging area.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
