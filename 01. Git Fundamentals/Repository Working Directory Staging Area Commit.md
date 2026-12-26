@@ -108,3 +108,9 @@ The staging area enables partial commits. You can split a large change into smal
 Amending commits replaces the most recent commit with a new one containing updated staging area content. This is useful for fixing typos in messages or including forgotten files. It rewrites history, so use it only on local commits not yet shared.
 
 Understanding these states transforms Git from a mysterious black box into a predictable tool. You always know where your changes are and what actions are required to move them forward.
+
+---
+
+## Connected in Github-101
+
+- [File Actions and Web Editor](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/file-actions-and-editor.md)
