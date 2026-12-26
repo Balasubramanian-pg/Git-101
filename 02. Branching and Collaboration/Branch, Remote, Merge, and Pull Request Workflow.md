@@ -91,4 +91,6 @@ Some teams automate this through platform settings. Enable automatic deletion if
 
 ## Connected in Github-101
 
-- [Creating a Pull Request](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/creating-a-pull-request.md)
+- [Creating a Pull Request](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/creating-a-pull-request.md) — Turns the conceptual Git branching workflow into the exact GitHub clicks for comparing branches, picking base vs compare, and opening a PR.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
