@@ -104,5 +104,7 @@ Version control your hook scripts. Store them in the repository even though Git 
 
 ## Connected in Github-101
 
-- [Linting and Formatting Guide](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/devex/linting-and-formatting.md)
-- [What Are Workflows?](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/actions/workflows/what-are-workflows.md)
+- [Linting and Formatting Guide](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/devex/linting-and-formatting.md) — Explains how local pre-commit Git hooks enforce formatting and linting before code is even committed to a branch.
+- [What Are Workflows?](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/actions/workflows/what-are-workflows.md) — Local Git hooks run only on one laptop and can be skipped; GitHub Actions workflows run the same checks centrally in the cloud for everyone.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
