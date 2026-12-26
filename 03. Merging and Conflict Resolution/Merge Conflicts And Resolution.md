@@ -96,3 +96,9 @@ git merge --abort
 ```
 
 This returns the repository to its pre-merge state. No partial changes remain. You can retry with a different strategy or seek assistance from teammates. Aborting is safer than committing a poorly resolved merge that breaks production.
+
+---
+
+## Connected in Github-101
+
+- [Merge Conflicts and Merge Strategies](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/merge-conflicts-and-strategies.md)
