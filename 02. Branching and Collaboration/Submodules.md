@@ -88,3 +88,9 @@ This two-step process ensures that the parent repository points to a known, stab
 8. Automate submodule management in CI/CD pipelines.
 9. Ensure submodules are initialized and updated before building or testing.
 10. Fail builds if submodule updates introduce breaking changes. This catches integration issues early.
+
+---
+
+## Connected in Github-101
+
+- [Dependency Graph](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/insights/dependency-graph.md)
