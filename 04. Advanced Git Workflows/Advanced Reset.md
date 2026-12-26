@@ -69,4 +69,6 @@ Running `git reset --hard` on a branch others are tracking causes divergence. Th
 
 ## Connected in Github-101
 
-- [Emergency Rollback Runbook](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/runbooks/emergency-rollback.md)
+- [Emergency Rollback Runbook](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/runbooks/emergency-rollback.md) — Shows why rewriting shared history with `git reset` is risky in production and contrasts it with structured rollback runbooks and atomic recovery.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
