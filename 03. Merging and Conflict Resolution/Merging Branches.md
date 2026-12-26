@@ -86,3 +86,9 @@ git revert -m 1 <merge-commit-hash>
 ```
 
 Investigate the root cause before attempting the merge again. Adjust the source branch or coordinate with other developers to prevent recurrence.
+
+---
+
+## Connected in Github-101
+
+- [PR Conversation Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/conversation.md)
