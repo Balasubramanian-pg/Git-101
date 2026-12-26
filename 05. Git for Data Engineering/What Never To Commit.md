@@ -59,3 +59,9 @@ Personal information subject to GDPR, HIPAA, or other regulations must never ent
 Some developers believe they can commit sensitive items and remove them later. Git history retains deleted content. Tools exist to purge objects, but they rewrite commit hashes. This breaks synchronization for everyone who cloned the repository. Teammates must reclone or perform complex recovery operations. The disruption far exceeds the initial mistake.
 
 Assume every commit is permanent. Act accordingly. Review changes carefully before staging. Use `.gitignore` aggressively. Scan for secrets automatically. Build habits that prevent errors rather than relying on remediation after the fact.
+
+---
+
+## Connected in Github-101
+
+- [Secret Scanning and Push Protection](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/security/secret-scanning.md)
