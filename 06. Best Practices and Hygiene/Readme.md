@@ -151,3 +151,9 @@ Bottom line: Select the merge strategy that aligns with your team's debugging re
 | **Onboarding** | New developers clone the repository. | Depends entirely on accurate, up-to-date Readme documentation. |
 
 The next phase of the course examines advanced continuous integration pipeline design, building directly upon the branch protection and automated gating concepts established in this module.
+
+---
+
+## Connected in Github-101
+
+- [Community Standards](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/insights/community-standards.md)
