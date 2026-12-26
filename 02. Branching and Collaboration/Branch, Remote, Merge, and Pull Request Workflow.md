@@ -86,3 +86,9 @@ Some teams automate this through platform settings. Enable automatic deletion if
 1. Merging directly to main without a PR bypasses review and testing safeguards. _Avoid this even for small changes_. The overhead of a PR is minimal compared to the risk of unreviewed code.
 2. Neglecting to sync your branch with the target before opening a PR leads to surprise conflicts during review. Fetch and merge or rebase before requesting review to surface issues early.
 3. Treating PR approval as a formality rather than genuine review degrades code quality. Engage thoughtfully with feedback and ask clarifying questions when suggestions seem unclear.
+
+---
+
+## Connected in Github-101
+
+- [Creating a Pull Request](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/creating-a-pull-request.md)
