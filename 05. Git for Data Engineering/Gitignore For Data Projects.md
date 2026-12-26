@@ -159,3 +159,9 @@ Thumbs.db
 **Use negation sparingly**. Re-including specific files within ignored directories creates confusion. Prefer organizing files into clearly separated directories where entire directories can be ignored safely.
 
 **Update when tooling changes**. Adding a new orchestration framework, database engine, or data format requires corresponding gitignore updates. Treat `.gitignore` as living documentation of your technology stack.
+
+---
+
+## Connected in Github-101
+
+- [Test Data Management](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/testing/test-data-management.md)
