@@ -50,4 +50,6 @@
 
 ## Connected in Github-101
 
-- [Code Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/README.md)
+- [Code Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/README.md) — The GitHub Code tab is the web mirror of a local Git repository — every file, folder, branch, and commit you learn in Chapter 01 surfaces here.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
