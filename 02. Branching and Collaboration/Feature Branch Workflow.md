@@ -84,3 +84,10 @@ Regular integration keeps conflicts small and manageable.
 ### 3. Keeping branches alive after merge clutters the repository. 
 - Delete promptly.
 - If you need to reference old work, use tags or rely on Git's ability to find any commit by hash.
+
+---
+
+## Connected in Github-101
+
+- [Branch and Tag Switcher](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/branch-and-tag-switcher.md)
+- [Linking Branches and Pull Requests](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/issues/working-with-an-issue/linking-branches-and-prs.md)
