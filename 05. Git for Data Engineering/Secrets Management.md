@@ -72,3 +72,11 @@ Monitor usage patterns for anomalous activity. Unexpected geographic locations, 
 **Sharing over insecure channels**: Sending credentials via email, Slack, or chat messages creates copies outside your control. Use secret management services or secure sharing tools designed for credentials. Limit visibility to those who absolutely need access.
 
 **Using production secrets in development**: Developers should never have access to production credentials for local testing. Use sanitized datasets and separate development environments. This limits blast radius if local machines are compromised.
+
+---
+
+## Connected in Github-101
+
+- [Secret Scanning and Push Protection](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/security/secret-scanning.md)
+- [Secrets and Variables](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/security-and-secrets/secrets-and-variables.md)
+- [Secret Rotation Strategy](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/security/secret-rotation.md)
