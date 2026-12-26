@@ -86,4 +86,6 @@ The second command should show minimal differences limited to metadata like comm
 
 ## Connected in Github-101
 
-- [Releases](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/right-sidebar/releases.md)
+- [Releases](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/right-sidebar/releases.md) — Teams commonly use `git cherry-pick` to pull a single urgent bug fix onto a release branch before publishing a patched GitHub Release.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
