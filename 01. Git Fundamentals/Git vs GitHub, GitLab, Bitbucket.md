@@ -45,3 +45,10 @@ CI/CD through Bitbucket Pipelines offers simplicity for basic workflows but lack
 All three platforms use standard Git protocols. Cloning, pushing, pulling, and branching work identically regardless of where you host. The differences appear in collaboration workflows, automation capabilities, and administrative features. Switching platforms requires migrating repositories and reconfiguring CI/CD but does not change how Git itself functions.
 
 Teams often maintain repositories on multiple platforms during transitions. Git's distributed nature makes this straightforward. Clone from one platform, add a second remote, push to both. Eventually consolidate once migration completes.
+
+---
+
+## Connected in Github-101
+
+- [Github-101 — Ecosystem Comparison](https://github.com/Balasubramanian-pg/Github-101/blob/main/README.md)
+- [Repository Navigation Tabs Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/repository-header/navigation-tabs-overview.md)
