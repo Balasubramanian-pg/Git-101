@@ -94,4 +94,6 @@ This restores your branch to exactly where it was before the rebase began. No wo
 
 ## Connected in Github-101
 
-- [PR Commits Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/commits.md)
+- [PR Commits Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/commits.md) — Rebasing produces a clean, linear commit history — and the PR Commits tab is where reviewers verify that step-by-step history before merging.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
