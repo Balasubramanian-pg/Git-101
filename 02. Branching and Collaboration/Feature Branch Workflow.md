@@ -89,5 +89,7 @@ Regular integration keeps conflicts small and manageable.
 
 ## Connected in Github-101
 
-- [Branch and Tag Switcher](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/branch-and-tag-switcher.md)
-- [Linking Branches and Pull Requests](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/issues/working-with-an-issue/linking-branches-and-prs.md)
+- [Branch and Tag Switcher](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/branch-and-tag-switcher.md) — Shows how to switch between, inspect, and create feature branches directly from GitHub's Code tab dropdown.
+- [Linking Branches and Pull Requests](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/issues/working-with-an-issue/linking-branches-and-prs.md) — Connects the feature branch workflow to team tracking by creating a linked branch straight from a GitHub Issue.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
