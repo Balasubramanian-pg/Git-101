@@ -66,4 +66,6 @@ Ask questions rather than making demands. "What happens if this column contains 
 
 ## Connected in Github-101
 
-- [Code Review, Approvals, and CODEOWNERS](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/code-review-and-approvals.md)
+- [Code Review, Approvals, and CODEOWNERS](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/code-review-and-approvals.md) — Translates core code-review principles into GitHub's exact review actions (Comment, Approve, Request changes) and `CODEOWNERS` routing.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
