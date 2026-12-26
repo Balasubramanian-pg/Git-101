@@ -50,5 +50,7 @@ Teams often maintain repositories on multiple platforms during transitions. Git'
 
 ## Connected in Github-101
 
-- [Github-101 — Ecosystem Comparison](https://github.com/Balasubramanian-pg/Github-101/blob/main/README.md)
-- [Repository Navigation Tabs Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/repository-header/navigation-tabs-overview.md)
+- [Github-101 — Ecosystem Comparison](https://github.com/Balasubramanian-pg/Github-101/blob/main/README.md) — Pairs the foundational distinction between Git and hosting platforms with Github-101's side-by-side comparison of GitHub, Azure DevOps, and GitLab.
+- [Repository Navigation Tabs Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/repository-header/navigation-tabs-overview.md) — Shows the exact collaboration tabs (Issues, PRs, Agents, Actions, Projects, Security) that GitHub layers on top of plain Git.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
