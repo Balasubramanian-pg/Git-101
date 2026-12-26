@@ -156,4 +156,6 @@ The next phase of the course examines advanced continuous integration pipeline d
 
 ## Connected in Github-101
 
-- [Community Standards](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/insights/community-standards.md)
+- [Community Standards](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/insights/community-standards.md) — Pairs team Git hygiene habits with GitHub's built-in Community Standards checklist that audits whether governance files are in place.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
