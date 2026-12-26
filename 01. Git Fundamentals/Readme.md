@@ -45,3 +45,9 @@
 | `git blame --ignore-revs-file` | Excludes listed refactoring/formatting commits from blame attribution. | Preserving original authorship when refactoring commits shifted lines around. | [Viewing History](./Viewing%20History.md) |
 | `git bisect start` / `good` / `bad` | Performs a binary search through commit history between known good and bad commits. | Quickly isolating the exact commit that introduced a reproducible bug. | [Viewing History](./Viewing%20History.md) |
 | `git bisect run` | Automates the test step during a `git bisect` session. | Finding a regressing commit reliably without manual human error. | [Viewing History](./Viewing%20History.md) |
+
+---
+
+## Connected in Github-101
+
+- [Code Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/README.md)
