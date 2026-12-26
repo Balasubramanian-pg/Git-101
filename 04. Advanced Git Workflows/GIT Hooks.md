@@ -99,3 +99,10 @@ Provide clear error messages. When a hook blocks a commit, explain why and how t
 Make hooks optional for legitimate exceptions. Allow bypassing with `--no-verify` when necessary but document when this is appropriate. Balance enforcement with practicality.
 
 Version control your hook scripts. Store them in the repository even though Git does not activate them automatically. This provides audit trail and enables team-wide updates when validation rules change.
+
+---
+
+## Connected in Github-101
+
+- [Linting and Formatting Guide](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/devex/linting-and-formatting.md)
+- [What Are Workflows?](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/actions/workflows/what-are-workflows.md)
