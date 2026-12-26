@@ -62,4 +62,6 @@ Review commits before pushing. Ensure no accidental inclusions slipped through. 
 
 ## Connected in Github-101
 
-- [README and Special Repository Files](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/readme-and-special-files.md)
+- [README and Special Repository Files](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/readme-and-special-files.md) — Highlights the essential repository files (`README.md`, `LICENSE`, `CODEOWNERS`, `.github/`) that GitHub detects and renders automatically.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
