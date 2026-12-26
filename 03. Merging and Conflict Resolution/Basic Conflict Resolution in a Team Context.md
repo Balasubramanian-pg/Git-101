@@ -37,3 +37,9 @@ Not every conflict needs resolution through consensus. Amazon's leadership princ
 Text-based communication strips tone and intent. What reads as dismissive may be brevity. Use video calls for sensitive discussions. Over-communicate context in written channels. Assume good faith until proven otherwise.
 
 The goal isn't eliminating conflict but channeling it into better outcomes. Teams that never disagree produce mediocre work. Teams that disagree well produce resilient systems.
+
+---
+
+## Connected in Github-101
+
+- [Merge Conflicts and Merge Strategies](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/merge-conflicts-and-strategies.md)
