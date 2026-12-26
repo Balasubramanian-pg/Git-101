@@ -57,3 +57,9 @@ Ask whether the file contains secrets. If yes, exclude it immediately. No except
 ## Maintaining Hygiene
 
 Review commits before pushing. Ensure no accidental inclusions slipped through. Use `git status` to verify the staging area matches your intent. Remove unrelated files. Split large commits into logical units. Keep the repository clean. A cluttered repository signals neglect. A curated repository signals professionalism.
+
+---
+
+## Connected in Github-101
+
+- [README and Special Repository Files](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/readme-and-special-files.md)
