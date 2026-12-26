@@ -115,3 +115,9 @@ const timeoutMs = 10000;
 * **During `git rebase`:** **The labels invert mentally**—`HEAD` is the upstream commit you are rebasing *onto*, and the incoming block is *your* commit being replayed.
 * **Inspecting both sides cleanly:** Use `git diff --ours`, `git diff --theirs`, or a visual tool (`git mergetool`). For **delete/modify** conflicts, `git status` tells you whether to keep the file (`git add`) or remove it (`git rm`).
 * **Recovering from a bad resolution:** If you already committed a broken merge, `git revert -m 1 <merge-commit-sha>` undoes it on `main` (note: reverting a merge commit makes future re-merges of the original branch tricky unless you revert the revert or coordinate carefully).
+
+---
+
+## Connected in Github-101
+
+- [Pull Requests Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/README.md)
