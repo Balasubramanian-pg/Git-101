@@ -56,3 +56,9 @@ Treat staging as a drafting table. Treat committing as publishing. The disciplin
 5. Commit with a descriptive message.
 6. Repeat.
 This cycle creates a deliberate rhythm where each step has a clear purpose. Skipping steps leads to accidental inclusions or vague commit messages.
+
+---
+
+## Connected in Github-101
+
+- [File Actions and Web Editor](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/file-actions-and-editor.md)
