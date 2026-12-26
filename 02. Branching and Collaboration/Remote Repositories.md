@@ -129,5 +129,7 @@ Verify the change with `git remote -v`.
 
 ## Connected in Github-101
 
-- [The '<> Code' Button](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/code-button.md)
-- [Owner, Repository Name, and Visibility Badge](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/repository-header/visibility-and-breadcrumbs.md)
+- [The '<> Code' Button](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/code-button.md) — GitHub hosts the remote repository URL you copy from the `<> Code` dropdown and connect locally as `origin`.
+- [Owner, Repository Name, and Visibility Badge](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/repository-header/visibility-and-breadcrumbs.md) — Helps learners understand who owns a remote repository and what Public, Private, Internal, and Archived visibility badges mean for access.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
