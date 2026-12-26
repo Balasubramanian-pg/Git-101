@@ -62,3 +62,9 @@ Some teams use both. LFS for static model weights deployed to production. DVC fo
 ## Migration Considerations
 
 Moving from LFS to DVC or vice versa requires rewriting history. This disrupts all collaborators. Plan migrations carefully. Communicate timelines. Provide scripts for updating local clones. Test thoroughly before announcing completion. Prevention through initial correct choice avoids these painful transitions.
+
+---
+
+## Connected in Github-101
+
+- [Packages](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/right-sidebar/packages.md)
