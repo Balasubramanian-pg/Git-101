@@ -35,3 +35,9 @@ This structure scales. Large teams manage hundreds of concurrent branches. Platf
 History tells the story of a project. Branches structure that story into chapters. Each merged branch represents a completed episode. The log shows when features were added, bugs were fixed, and refactors occurred. This narrative aids onboarding. New developers read history to understand evolution. They see how decisions were made and why certain patterns exist.
 
 Flat histories without branches obscure this narrative. Changes appear as a undifferentiated stream. Context is lost. Branches preserve intent. They link code to purpose. This clarity reduces maintenance burden over time. Understanding why code exists is half the battle in modifying it safely.
+
+---
+
+## Connected in Github-101
+
+- [Branches and Rulesets](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/code-and-automation/branches-and-rulesets.md)
