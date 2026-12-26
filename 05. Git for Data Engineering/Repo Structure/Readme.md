@@ -18,4 +18,6 @@ data-platform/
 
 ## Connected in Github-101
 
-- [README and Special Repository Files](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/readme-and-special-files.md)
+- [README and Special Repository Files](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/readme-and-special-files.md) — Connects folder-layout conventions in a data engineering repo with the special files GitHub surfaces automatically on the Code tab.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
