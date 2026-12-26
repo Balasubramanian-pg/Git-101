@@ -118,3 +118,9 @@ Bottom line: Git manages text and logic. DVC or object storage manages data and 
 | **Deployment** | Orchestration system pulls the approved code to execute pipelines. | The deployed environment fetches secrets independently of the Git repository. |
 
 The next phase of the course examines advanced continuous integration pipeline design, building directly upon the branch protection and automated gating concepts established in this module.
+
+---
+
+## Connected in Github-101
+
+- [System Architecture Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/architecture/system-overview.md)
