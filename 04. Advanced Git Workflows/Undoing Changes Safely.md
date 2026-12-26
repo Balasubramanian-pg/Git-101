@@ -114,3 +114,10 @@ Test after undoing changes. Reverting or resetting may leave the codebase in an 
 Communicate when rewriting shared history. If you must force push after a local reset, notify teammates immediately. Provide instructions for recovering their local branches. Coordination minimizes disruption.
 
 Prefer revert over reset for public branches. Revert is transparent. Reset is destructive. Transparency builds trust. Destruction creates confusion. Choose the method that preserves team velocity and historical clarity.
+
+---
+
+## Connected in Github-101
+
+- [Wiki History and Permissions](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/wiki/wiki-history-and-permissions.md)
+- [Emergency Rollback Runbook](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/runbooks/emergency-rollback.md)
