@@ -104,4 +104,6 @@ Here `H` has two incoming edges: from `D` and from `F`, representing the merge c
 
 ## Connected in Github-101
 
-- [General: Pull Requests and Merge Options](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/general/pull-requests-and-merge-options.md)
+- [General: Pull Requests and Merge Options](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/general/pull-requests-and-merge-options.md) — Links Git's merge commit mechanics to the repository Settings toggles that allow Merge commit, Squash and merge, or Rebase and merge.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
