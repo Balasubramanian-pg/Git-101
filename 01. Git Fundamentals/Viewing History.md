@@ -146,3 +146,9 @@ Use `--merges` to show only merge commits.
 4. History does not reflect runtime behavior or performance characteristics.
 5. It is a record of changes, not a guarantee of correctness.
 6. Use it as one tool among many for understanding the codebase.
+
+---
+
+## Connected in Github-101
+
+- [Commit History and Status Checks](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/commit-history-and-checks.md)
