@@ -57,3 +57,9 @@ Git scales well because most operations work locally on the object database. Rea
 Large repositories slow down due to object count rather than total size. Millions of objects increase lookup time even if packfiles compress them efficiently. Shallow clones reduce initial download by limiting history depth but create incomplete local repositories that cannot perform certain operations like full history searches.
 
 Sparse checkout allows working with subsets of large monorepos. Git downloads all objects but checks out only specified paths into the working directory. This reduces disk usage and IDE indexing overhead while maintaining full history access.
+
+---
+
+## Connected in Github-101
+
+- [State Management (Delta ACID Logs)](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/architecture/state-management.md)
