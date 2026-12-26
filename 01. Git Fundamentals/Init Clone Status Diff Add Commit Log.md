@@ -163,4 +163,6 @@ git log -- path/to/file.py
 
 ## Connected in Github-101
 
-- [The '<> Code' Button](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/code-button.md)
+- [The '<> Code' Button](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/code-button.md) — The green `<> Code` button on GitHub provides the exact HTTPS, SSH, or GitHub CLI URL you pass into `git clone`.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
