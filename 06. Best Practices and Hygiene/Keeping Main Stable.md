@@ -51,3 +51,9 @@ Avoid blame-focused language. Focus on systemic improvements rather than individ
 Track metrics like deployment frequency, lead time for changes, change failure rate, and mean time to restore. These DORA metrics indicate whether your stability practices are effective. Declining metrics signal process degradation requiring attention.
 
 Celebrate stability achievements publicly. Teams maintaining high-quality main branches deserve recognition equal to teams shipping new features. Stability enables sustainable velocity over time.
+
+---
+
+## Connected in Github-101
+
+- [Branches and Rulesets](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/code-and-automation/branches-and-rulesets.md)
