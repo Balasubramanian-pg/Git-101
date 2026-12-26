@@ -48,4 +48,6 @@ Monitor the merged code in production. Be prepared to address issues that surfac
 
 ## Connected in Github-101
 
-- [Draft vs Ready for Review](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/draft-vs-ready-pr.md)
+- [Draft vs Ready for Review](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/draft-vs-ready-pr.md) — Expands the PR workflow with Draft Pull Requests so teammates can share early work without triggering final review noise.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
