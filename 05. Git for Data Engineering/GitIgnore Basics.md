@@ -72,4 +72,6 @@ Update gitignore when tooling changes. Adding a new linter, test framework, or b
 
 ## Connected in Github-101
 
-- [File Tree and Explorer](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/file-tree-and-explorer.md)
+- [File Tree and Explorer](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/file-tree-and-explorer.md) — Explains why local temp files, caches, and IDE clutter hidden by `.gitignore` never appear in GitHub's repository file explorer.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
