@@ -62,4 +62,6 @@ Sparse checkout allows working with subsets of large monorepos. Git downloads al
 
 ## Connected in Github-101
 
-- [State Management (Delta ACID Logs)](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/architecture/state-management.md)
+- [State Management (Delta ACID Logs)](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/architecture/state-management.md) — Connects Git's immutable object store and commit log concepts to how data lakehouses implement ACID transaction logs and time travel.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
