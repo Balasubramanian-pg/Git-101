@@ -56,3 +56,10 @@ If you cannot articulate the change in a single sentence, the commit is likely t
 ## The Review Test
 
 Before committing, read your message aloud. Does it make sense to someone who has not seen the code? Does it explain the motivation? If you had to debug this change next year, would this message help? If the answer is no, rewrite it. The extra thirty seconds saves hours of future investigation.
+
+---
+
+## Connected in Github-101
+
+- [Linking Branches and Pull Requests](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/issues/working-with-an-issue/linking-branches-and-prs.md)
+- [Release Strategy & Semantic Versioning](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/cicd/release-strategy.md)
