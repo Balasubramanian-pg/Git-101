@@ -40,4 +40,6 @@ Flat histories without branches obscure this narrative. Changes appear as a undi
 
 ## Connected in Github-101
 
-- [Branches and Rulesets](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/code-and-automation/branches-and-rulesets.md)
+- [Branches and Rulesets](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/code-and-automation/branches-and-rulesets.md) — Branches protect work by convention; GitHub Rulesets and branch protection enforce those safeguards automatically on `main`.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
