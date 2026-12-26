@@ -193,4 +193,6 @@ The next phase of the course examines repository hosting platforms and the confi
 
 ## Connected in Github-101
 
-- [Actions Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/actions/README.md)
+- [Actions Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/actions/README.md) — Advanced local Git habits (hooks, resets, monorepo rules) scale across a team when paired with server-side automation in GitHub Actions.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
