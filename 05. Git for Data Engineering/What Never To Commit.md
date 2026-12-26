@@ -64,4 +64,6 @@ Assume every commit is permanent. Act accordingly. Review changes carefully befo
 
 ## Connected in Github-101
 
-- [Secret Scanning and Push Protection](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/security/secret-scanning.md)
+- [Secret Scanning and Push Protection](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/security/secret-scanning.md) — Demonstrates how GitHub acts as the safety net when someone accidentally tries to push credentials, keys, or tokens listed in 'never commit'.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
