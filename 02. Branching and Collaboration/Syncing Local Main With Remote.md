@@ -77,4 +77,6 @@ For data engineering projects, validate that schema changes or configuration upd
 
 ## Connected in Github-101
 
-- [Fork](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/repository-header/fork.md)
+- [Fork](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/repository-header/fork.md) — Pairs local `git fetch` / `git pull` syncing commands with GitHub's one-click 'Sync fork' button for keeping forked repos up to date.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
