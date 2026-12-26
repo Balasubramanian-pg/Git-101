@@ -50,4 +50,6 @@ Neglecting commit message quality. Small commits with vague messages provide lit
 
 ## Connected in Github-101
 
-- [PR Commits Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/commits.md)
+- [PR Commits Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/commits.md) — Small, focused commits shine in GitHub's PR Commits tab, making reviews faster and rollbacks surgical.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
