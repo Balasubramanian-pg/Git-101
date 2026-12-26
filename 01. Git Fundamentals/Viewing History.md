@@ -151,4 +151,6 @@ Use `--merges` to show only merge commits.
 
 ## Connected in Github-101
 
-- [Commit History and Status Checks](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/commit-history-and-checks.md)
+- [Commit History and Status Checks](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/commit-history-and-checks.md) — Maps terminal commands like `git log` to GitHub's visual commit timeline, diff viewer, verified badges, and CI check indicators.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
