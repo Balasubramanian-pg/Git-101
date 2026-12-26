@@ -120,4 +120,6 @@ const timeoutMs = 10000;
 
 ## Connected in Github-101
 
-- [Pull Requests Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/README.md)
+- [Pull Requests Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/README.md) — Branches create safe parallel workspaces locally; GitHub Pull Requests are how teams review, discuss, test, and merge those branches back together.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
