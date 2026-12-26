@@ -81,3 +81,9 @@ git diff abc1234 HEAD
 ```
 
 The second command should show minimal differences limited to metadata like commit hash and possibly whitespace handling.
+
+---
+
+## Connected in Github-101
+
+- [Releases](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/right-sidebar/releases.md)
