@@ -62,3 +62,9 @@ Maintain a clear distinction between experimental and production assets. Label n
 Review notebooks for logical flow, output cleanliness, and dependency clarity. Check that cells execute sequentially without errors. Verify that outputs are stripped or minimal. Ensure no secrets exist in code or metadata. Confirm that external dependencies are documented.
 
 Treat notebook reviews with the same rigor as code reviews. Poor notebook hygiene propagates technical debt across the team. Establish standards early and enforce them consistently.
+
+---
+
+## Connected in Github-101
+
+- [PR Files Changed Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/files-changed.md)
