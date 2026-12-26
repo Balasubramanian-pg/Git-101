@@ -123,4 +123,6 @@ The next phase of the course examines advanced continuous integration pipeline d
 
 ## Connected in Github-101
 
-- [System Architecture Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/architecture/system-overview.md)
+- [System Architecture Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/architecture/system-overview.md) — Connects what data engineers version in Git (SQL, Python, configs, tests) with the Medallion Lakehouse reference platform in Github-101.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
