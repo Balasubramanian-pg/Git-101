@@ -87,4 +87,6 @@ Assign repository stewards responsible for overall health. They enforce standard
 
 ## Connected in Github-101
 
-- [Reusable Workflows](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/cicd/reusable-workflows.md)
+- [Reusable Workflows](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/cicd/reusable-workflows.md) — Balances monorepo vs multi-repo tradeoffs by showing how GitHub Actions reusable workflows share CI/CD standards across repositories.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
