@@ -61,3 +61,9 @@ Check that metadata tagging or lineage information is captured if your platform 
 Assume the code will run at ten times the current volume. Will it scale? Assume the source schema will change unexpectedly. Will it degrade gracefully? Assume someone else will maintain this code in six months. Is it understandable?
 
 Ask questions rather than making demands. "What happens if this column contains nulls?" prompts deeper thinking than "Add null handling." The goal is shared understanding and robust systems, not proving reviewer superiority.
+
+---
+
+## Connected in Github-101
+
+- [Code Review, Approvals, and CODEOWNERS](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/code-review-and-approvals.md)
