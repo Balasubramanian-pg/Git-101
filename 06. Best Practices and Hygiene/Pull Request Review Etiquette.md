@@ -43,3 +43,9 @@ Non-native English speakers may struggle with idiomatic expressions. Write clear
 Treat reviews as bidirectional learning opportunities. Authors learn from reviewer feedback. Reviewers learn by examining different approaches to problems. If you consistently see the same mistake across multiple PRs, propose a linting rule or documentation update to prevent recurrence. Systemic improvements reduce individual review burden over time.
 
 Reflect on your own review patterns. Are you too lenient? Too critical? Do you focus on style over substance? Seek feedback from teammates about your review quality. Continuous improvement applies to reviewers as much as authors.
+
+---
+
+## Connected in Github-101
+
+- [PR Files Changed Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/files-changed.md)
