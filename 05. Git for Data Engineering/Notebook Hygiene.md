@@ -67,4 +67,6 @@ Treat notebook reviews with the same rigor as code reviews. Poor notebook hygien
 
 ## Connected in Github-101
 
-- [PR Files Changed Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/files-changed.md)
+- [PR Files Changed Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/files-changed.md) — Cleaning notebook outputs before committing makes the GitHub PR `Files changed` diff readable for reviewers instead of drowning them in JSON.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
