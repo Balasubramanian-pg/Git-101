@@ -14,3 +14,8 @@ data-platform/
 └── docs/                  # Data dictionary and lineage
 ```
 
+---
+
+## Connected in Github-101
+
+- [README and Special Repository Files](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/readme-and-special-files.md)
