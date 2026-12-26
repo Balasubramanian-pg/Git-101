@@ -188,3 +188,9 @@ Bottom line: Select reset for local cleanup, revert for shared history correctio
 | **Repository Scaling** | The codebase grows to millions of files across many teams. | The organization adopts monorepo strategies, implementing sparse checkout and affected-only builds. |
 
 The next phase of the course examines repository hosting platforms and the configuration of remote collaboration tools, building directly upon the hook enforcement and branch management concepts established in this module.
+
+---
+
+## Connected in Github-101
+
+- [Actions Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/actions/README.md)
