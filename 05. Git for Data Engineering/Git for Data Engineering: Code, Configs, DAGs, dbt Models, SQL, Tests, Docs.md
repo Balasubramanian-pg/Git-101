@@ -95,4 +95,6 @@ Use Git tags for release versioning. Tag stable states of your data platform. Th
 
 ## Connected in Github-101
 
-- [Databricks Asset Bundles](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/infrastructure/databricks-asset-bundles.md)
+- [Databricks Asset Bundles](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/infrastructure/databricks-asset-bundles.md) — Shows how version-controlled code, configs, and pipelines get packaged and deployed automatically across environments using DABs and GitHub Actions.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
