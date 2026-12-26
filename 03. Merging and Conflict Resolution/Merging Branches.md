@@ -91,4 +91,6 @@ Investigate the root cause before attempting the merge again. Adjust the source 
 
 ## Connected in Github-101
 
-- [PR Conversation Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/conversation.md)
+- [PR Conversation Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/conversation.md) — While `git merge` integrates branches locally, teams usually trigger the final merge through the Merge box at the bottom of a PR's Conversation tab.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
