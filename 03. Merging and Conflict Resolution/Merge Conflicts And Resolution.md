@@ -101,4 +101,6 @@ This returns the repository to its pre-merge state. No partial changes remain. Y
 
 ## Connected in Github-101
 
-- [Merge Conflicts and Merge Strategies](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/merge-conflicts-and-strategies.md)
+- [Merge Conflicts and Merge Strategies](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/merge-conflicts-and-strategies.md) — Pairs the local conflict-marker guide (`<<<<<<<`, `=======`, `>>>>>>>`) with GitHub's UI walkthrough for resolving conflicts on a PR.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
