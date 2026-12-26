@@ -67,4 +67,6 @@ Moving from LFS to DVC or vice versa requires rewriting history. This disrupts a
 
 ## Connected in Github-101
 
-- [Packages](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/right-sidebar/packages.md)
+- [Packages](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/right-sidebar/packages.md) — Both guides solve the same core problem: keeping large binaries, artifacts, and datasets out of normal Git history by storing them in purpose-built systems.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
