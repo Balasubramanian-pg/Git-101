@@ -43,3 +43,9 @@ GitHub calls them Pull Requests. GitLab calls them Merge Requests. Bitbucket use
 Delete the source branch after successful merge. Stale branches clutter the repository and confuse contributors about active work. Most platforms offer automatic deletion settings. Enable them. Update any related tickets or project management items to reflect completion.
 
 Monitor the merged code in production. Be prepared to address issues that surface only under real workload conditions. The PR workflow does not end at merge. It ends when the change proves stable in production.
+
+---
+
+## Connected in Github-101
+
+- [Draft vs Ready for Review](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/draft-vs-ready-pr.md)
