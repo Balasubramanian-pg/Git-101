@@ -64,3 +64,21 @@ This index maps **60 exact connections** between local Git fundamentals in **Git
 | 58 | [06. Best Practices and Hygiene/Small Atomic Commits.md](https://github.com/Balasubramanian-pg/Git-101/blob/main/06.%20Best%20Practices%20and%20Hygiene/Small%20Atomic%20Commits.md) | [PR Commits Tab](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/pr-tabs/commits.md) | Small, focused commits shine in GitHub's PR Commits tab, making reviews faster and rollbacks surgical. |
 | 59 | [06. Best Practices and Hygiene/Writing Useful Commit Messages.md](https://github.com/Balasubramanian-pg/Git-101/blob/main/06.%20Best%20Practices%20and%20Hygiene/Writing%20Useful%20Commit%20Messages.md) | [Linking Branches and Pull Requests](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/issues/working-with-an-issue/linking-branches-and-prs.md) | GitHub parses keywords like `Fixes #14` or `Closes #22` right inside commit and PR messages to automatically link and close Issues. |
 | 60 | [06. Best Practices and Hygiene/Writing Useful Commit Messages.md](https://github.com/Balasubramanian-pg/Git-101/blob/main/06.%20Best%20Practices%20and%20Hygiene/Writing%20Useful%20Commit%20Messages.md) | [Release Strategy & Semantic Versioning](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/cicd/release-strategy.md) | Clean conventional commit messages (`feat:`, `fix:`) power automated semantic versioning, release notes, and changelogs on GitHub. |
+---
+
+## How Both Repositories Work Together
+
+```mermaid
+flowchart LR
+    A["Git-101<br/>(Local Engine: Commits, Branches, Merges, Hygiene)"] --> B["Github-101<br/>(Cloud Layer: PRs, Actions, Rulesets, Security)"]
+    B --> C["Production Delivery<br/>(Code Reviews, CI/CD, Releases, Runbooks)"]
+    C -. "Feedback & History" .-> A
+```
+
+### Recommended Reading Paths by Role
+
+- **Beginners:** Start with `Git-101` Chapters `01`–`02` to master commits, staging, and branches locally, then jump into Github-101's [Code Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/code/README.md) and [Pull Requests Tab Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/README.md) to see those same concepts on GitHub.com.
+- **Tech Leads & Reviewers:** Pair `Git-101` Chapters `03` and `06` (merging, conflicts, atomic commits, review etiquette) with Github-101's [Branches and Rulesets](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/settings/code-and-automation/branches-and-rulesets.md), [Code Review, Approvals, and CODEOWNERS](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/code-review-and-approvals.md), and [Release Strategy & Semantic Versioning](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/cicd/release-strategy.md).
+- **Data Engineers:** Combine `Git-101` Chapter `05` (notebook hygiene, `.gitignore`, secrets, DAG/dbt/test repo layout) with Github-101's [System Architecture Overview](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/architecture/system-overview.md), [Databricks Asset Bundles](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/infrastructure/databricks-asset-bundles.md), and [Data Quality Framework](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/testing/data-quality-framework.md).
+
+> **Reverse map:** [View the companion GIT-101-CONNECTIONS.md index in Github-101](https://github.com/Balasubramanian-pg/Github-101/blob/main/GIT-101-CONNECTIONS.md).
