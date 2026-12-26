@@ -119,5 +119,7 @@ Prefer revert over reset for public branches. Revert is transparent. Reset is de
 
 ## Connected in Github-101
 
-- [Wiki History and Permissions](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/wiki/wiki-history-and-permissions.md)
-- [Emergency Rollback Runbook](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/runbooks/emergency-rollback.md)
+- [Wiki History and Permissions](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/wiki/wiki-history-and-permissions.md) — Extends safe-undo thinking from code (`git revert`) to team documentation, where GitHub Wiki tracks page revisions you can restore anytime.
+- [Emergency Rollback Runbook](https://github.com/Balasubramanian-pg/Github-101/blob/main/docs/runbooks/emergency-rollback.md) — Links safe commit reversal fundamentals to full production incident recovery when code and data changes both need to roll back.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
