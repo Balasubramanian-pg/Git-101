@@ -122,4 +122,6 @@ To abandon before committing, run `git merge --abort`.
 
 ## Connected in Github-101
 
-- [Merge Conflicts and Merge Strategies](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/merge-conflicts-and-strategies.md)
+- [Merge Conflicts and Merge Strategies](https://github.com/Balasubramanian-pg/Github-101/blob/main/interface/pull-requests/merge-conflicts-and-strategies.md) — Bridges local Git merge concepts directly to GitHub's browser conflict editor and the three merge buttons inside every pull request.
+
+> **Cross-repo map:** [Browse all 60 Git-101 ↔ Github-101 connections](https://github.com/Balasubramanian-pg/Git-101/blob/main/GITHUB-101-CONNECTIONS.md).
